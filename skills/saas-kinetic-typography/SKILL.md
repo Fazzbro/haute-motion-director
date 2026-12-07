@@ -127,3 +127,18 @@ tl.fromTo(".echo-row-center",
 - **Curved Polar Geometry**: Categories (`reviews`, `headlines`, `conversations`) sit on rotating radial spokes pivoted off-canvas to the left (`transform-origin: -140px 50%`).
 - **Active Selection Glow**: The active category is high-contrast pure white with a glowing blue indicator (`>`), while inactive categories fade to `rgba(255,255,255,0.28)` and scale down (`0.85x`).
 - **Snapping Step Easing**: The wheel rotates with mechanical step-easing (`ease: "power2.inOut"`, rotation angle steps of `12°–18°`).
+
+---
+
+### Style 6: Long-Form Essay Highlight Sweep, Color-Flood Slot Roll & Ink Marginalia
+**Seen In**: High-retention 8+ minute X/YouTube video essays (Tuan Le — `Archetype 7`).  
+**Best For**: Talking-head spoken stress punctuation, chapter roadmaps, and annotated document cutaways (`24 fps`).
+
+#### Ingredients & Rules:
+1. **A-Roll Single-Word Highlight Caption**:
+   - Minimal 1-line lower-center overlay over A-roll (`font-size: 24px–28px`, `Inter`, `-0.02em`, crisp `0 2px 12px rgba(0,0,0,0.65)` shadow).
+   - Words appear on spoken stress cadence; **at most one operative word** receives an expanding solid Signal Accent backing (`background: #EC5C00; color: #FFFFFF; padding: 2px 8px; border-radius: 3px`) driven via `scaleX: 0 → 1`.
+2. **Full-Bleed Color-Flood Weight-Contrast Slot Roll**:
+   - Instant hard cut to `100%` Signal Accent (`#EC5C00`) canvas. Crisp white bold prefix (`font-weight: 700`, e.g., `"Your content structure: "`) holds steady while the trailing subject swaps vertically in light weight (`font-weight: 300`, `y: 28px → 0`, `opacity: 0 → 1`).
+3. **Handwritten Ink Marginalia + Bezier Loop Arrow**:
+   - Contrast geometric sans chapter headers (`CHAPTER 1`, `01`) against casual marker handwriting (`Caveat` / brush script, `26px–32px`) revealing word-by-word (`opacity: 0.45 → 1.0`, `80ms/word` stagger) while an organic curved `<path>` arrow draws onto margins via `stroke-dashoffset`.

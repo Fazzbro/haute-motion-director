@@ -2,9 +2,9 @@
 
 Modular Antigravity plugin bundling auteur motion direction, Remotion markup/motion blur, kinetic typography, procedural studio backdrops, and procedural sound design skills for SaaS product videos and motion graphics.
 
-## Dual Execution System: Replication vs. From-Scratch
+## Triple Execution System: Replication, From-Scratch & Long-Form (8+ Min)
 
-Haute Motion Director supports two distinct, production-grade operational modes:
+Haute Motion Director (`v3.0.0`) supports three production-grade operational pathways:
 
 1. **Pathway A: High-Density Motion Forensics & Replication** (When reference footage is provided):
    - Dense frame sampling ($6–10\text{ frames/cut}$) to eliminate static slide blind spots.
@@ -18,15 +18,21 @@ Haute Motion Director supports two distinct, production-grade operational modes:
      - **Layer 3: Tactile Micro-UI Forensics & 3D Stage Choreography**: Authentic window frames, 3D perspective gimbal trajectories, live SVG vector cursor actuation with tactile click depression (`scale: 0.94`), real-time input streaming, and staggered cascades.
      - **Layer 4: Procedural Non-Fatiguing SFX & Anti-Fatigue Audio** (`saas-code-sfx`): 100% pure Python DSP synthesis (`sfx_engine.py`) with mandatory 8/8 PASS from `audit_sfx.py`.
 
+3. **Pathway C: Long-Form (8–20+ Min) Hybrid Video Essay Architecture** (`Archetype 7`):
+   - Built for `24 fps` talking-head essays combining live studio A-roll with high-retention `3–7s` alternating motion-graphic cutaways (`skills/haute-motion-director/references/long-form-essay-architecture.md`).
+   - **Studio Anchor Harmony**: Extracts the hero Signal Accent directly from the host's physical frame (`#EC5C00` paired with `#F8F8F8` cleanroom paper and `#141414` obsidian graph grids).
+   - **9 Editorial Primitives & Chunked Pipeline**: Chapter steppers (`①–⑦`), dual-phase crash charts, weight-contrast color floods, handwritten SVG loop marginalia, and `60–90s` chunked chapter renders stitched cleanly via `ffmpeg`.
+
 ## Bundled Skills
 
-- **`haute-motion-director`** (`skills/haute-motion-director/SKILL.md`) — Zero-slop art direction, 60+ negative aesthetic constraints, 6 visual archetypes, high-density continuous motion forensics, and HyperFrames multi-scene engineering.
-- **`saas-kinetic-typography`** (`skills/saas-kinetic-typography/SKILL.md`) — 5 signature kinetic typography styles:
+- **`haute-motion-director`** (`skills/haute-motion-director/SKILL.md`) — Zero-slop art direction, 60+ negative aesthetic constraints, 7 visual archetypes (including `Archetype 7` long-form `24fps` video essays), high-density continuous motion forensics, and HyperFrames multi-scene engineering.
+- **`saas-kinetic-typography`** (`skills/saas-kinetic-typography/SKILL.md`) — 6 signature kinetic typography styles:
   1. Cobalt expanding highlight box & fisheye ribbon echo punch
   2. In-situ nested forum/review thread (Reddit/Slack/Discord) with SVG stems, real-time typing, and optical depth-of-field blur
   3. Staccato voice-locked kinetic headline reveals with directional velocity blur
   4. Decelerating numerical tickers & metric odometers
   5. Curved category wheel & monospace AST token streaming
+  6. Long-form essay A-roll single-word highlight sweep, color-flood slot roll & handwritten ink marginalia
 - **`saas-procedural-backdrops`** (`skills/saas-procedural-backdrops/SKILL.md`) — 6 pure-code CSS/SVG atmospheric backdrops (electric cobalt studio canvas, obsidian arctic-blue radial horizon, twilight celestial sky with 3D orbital arcs, deep space floor glow, and dashed architectural guideline grids).
 - **`saas-procedural-gradients`** (`skills/saas-procedural-gradients/SKILL.md`) — 13 deterministic 60fps procedural gradient engines (Melt, Mesh, Silk, Beams, Glow, Ripple, Ribbons, Tide, Halo, Horizon, Linear, Radial, Conic), fluted glass optical refraction pass (`glassPass`), film grain noise (`grainPass`), and archetype color palettes for Remotion and HyperFrames.
 - **`saas-code-sfx`** (`skills/saas-code-sfx/SKILL.md`) — Pure-code Python (`NumPy` + `SciPy`) tactile SaaS SFX synthesis engine (16 organic primitives, polymorphic anti-repetition, scale-locking, anti-piercing peak guards) plus an automated 8-gate DSP anti-fatigue auditor.

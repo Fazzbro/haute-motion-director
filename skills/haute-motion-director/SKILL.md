@@ -1,18 +1,15 @@
 ---
 name: haute-motion-director
 description: >-
-  Zero-Slop High-End Motion Graphics & Video Art Director Skill for HyperFrames.
-  Directs, storyboards, and codes auteur-grade product launches, SaaS animations,
-  developer CLI explainers, industrial hardware teasers, and editorial brand films
-  across 6 distinct world-class design archetypes. Enforces: (1) The Haute Motion
-  Constitution & 70+ Negative Aesthetic Constraints (no AI slop, no cyberpunk neon,
-  no greyish toggle overlays, no capsule eyebrow pills, no red/green strikethrough diff cards,
-  no repetitive SFX), (2) The 6-Archetype Creative System,
-  (3) Archetype-Specific Non-Fatiguing Audio Architecture, (4) The High-Density Continuous
-  Motion Forensics Protocol (capturing every micro-interaction, active scroll, counter tick,
-  staggered cascade, and kinetic reveal, eliminating the static screenshot blind spot), and
-  (5) Production-Grade HyperFrames Multi-Scene Code Construction.
-version: 2.2.0
+  Zero-Slop High-End Motion Graphics & Video Art Director Skill for HyperFrames and Remotion.
+  Directs, edits, storyboards, and codes auteur-grade short-form product launches AND
+  long-form (8+ minute) hybrid talking-head video essays across 7 world-class design
+  archetypes. Enforces: (1) The Haute Motion Constitution & 70+ Negative Aesthetic Constraints,
+  (2) The 7-Archetype Creative System (including Archetype 7: 24fps Long-Form Editorial Essay
+  & A-Roll Motion Architecture), (3) Archetype-Specific Non-Fatiguing Audio Architecture,
+  (4) High-Density Continuous Motion Forensics (6-10 frames/shot), and (5) Chunked Long-Form
+  8-20+ Minute Hybrid A-Roll + Motion Graphics Production Pipelines.
+version: 3.0.0
 triggers:
   - generate high end video
   - create original video
@@ -23,6 +20,10 @@ triggers:
   - saas product animation
   - product launch video
   - hardware teaser video
+  - edit long form video
+  - long form video essay
+  - youtube essay motion graphics
+  - hybrid a-roll explainer
 ---
 
 # Haute Motion Director (`SKILL.md` — Multi-Archetype Auteur Edition)
@@ -77,6 +78,7 @@ Audit every storyboard, color token, motion curve, and sound design stem against
 > - **Procedural Gradients & Optical Shaders (`saas-procedural-gradients`)**: MANDATORY for animated chromatic backgrounds in From-Scratch creation. When animating or coding dynamic 60fps chromatic strata (Melt, Mesh, Silk, Beams, Glow, Ripple, Ribbons, Tide, Halo, Horizon), fluted glass optical refraction passes, or film grain noise in Remotion or HyperFrames, invoke `../saas-procedural-gradients/SKILL.md`.
 > - **Pure-Code SFX (`saas-code-sfx`)**: MANDATORY for audio engineering. For SaaS product demos, UI walkthroughs, and procedural non-fatiguing SFX, invoke `../saas-code-sfx/SKILL.md` to synthesize scale-locked, polymorphic SFX tracks purely in Python and validate them with its automated 8-gate `audit_sfx.py` check before rendering.
 > - **Motion Blur & Remotion Markup (`remotion-markup`)**: When applying physically-accurate shutter-angle motion blur (`<HtmlInCanvasMotionBlur>` or `<TransitionSeries.Transition motionBlur={{shutterAngle, samples}}>`) or authoring Remotion React compositions, invoke `../remotion-markup/SKILL.md` and read `../remotion-markup/motion-blur.md`.
+> - **Long-Form (8+ Min) Hybrid Video Essays (`references/long-form-essay-architecture.md`)**: MANDATORY when editing or creating 8–20+ minute talking-head essays, founder breakdowns, or hybrid A-roll + motion-graphic explainers (Archetype 7). Covers `24 fps` film cadence, `3–7s` alternating visual pulse, Studio Anchor prop-derived palettes (`#EC5C00` / `#F8F8F8` / `#141414`), dual-font marginalia, the 9 editorial graphic primitives, and the 4-stage chunked render pipeline.
 
 ### D. UI Component & Layout Bans (The Anti-SaaS Slop Rules)
 19. **NEVER** use floating stadium pill badges (`border-radius: 999px`) or capsule containers as category/feature eyebrows above headlines (e.g. `SMART FORMATTING ENGINE`, `● SYSTEM-WIDE DICTATION`). If an eyebrow or category tag is needed, use pure, unboxed typography (a quiet, small uppercase sans-serif line in `Inter` or an editorial serif with no capsule container).
@@ -92,9 +94,9 @@ Audit every storyboard, color token, motion curve, and sound design stem against
 
 ---
 
-## 2. THE 6 WORLD-CLASS MOTION ARCHETYPES
+## 2. THE 7 WORLD-CLASS MOTION ARCHETYPES
 
-Before writing a single line of code, select **EXACTLY ONE** of these 6 archetypes based on the subject matter:
+Before writing a single line of code, select **EXACTLY ONE** of these 7 archetypes based on the subject matter:
 
 ```
 +---------------------------------------------------------------------------------------+
@@ -125,6 +127,11 @@ Before writing a single line of code, select **EXACTLY ONE** of these 6 archetyp
 | 6. Living Data &     | Fintech, Analytics, Market  | Cartesian spline growth, live    |
 |    Infographics      | Velocity, Macro Economics   | ticker feeds, sankey flows, dot  |
 |                      |                             | matrix grids, telemetry badges   |
++----------------------+-----------------------------+----------------------------------+
+| 7. Long-Form Essay   | 8–20+ Min YouTube/X Essays, | 24fps A-roll + 3-7s alternating  |
+|    & Talking-Head    | Founder Deep-Dives, Hybrid  | cutaways, prop-locked orange/    |
+|    Explainer (24fps) | A-Roll + Diagrams (Tuan Le) | paper/carbon palette, 1-word     |
+|                      |                             | highlight captions, chap. steppers|
 +----------------------+-----------------------------+----------------------------------+
 ```
 
@@ -205,6 +212,17 @@ Before writing a single line of code, select **EXACTLY ONE** of these 6 archetyp
   - **Zero-Overshoot Bar Charts**: Staggered bar charts expanding from zero with crisp linear/power2 velocity.
 - **Pacing**: Smooth continuous data flow snapping into sharp numerical milestone pauses.
 - **Audio Palette**: Precision clockwork escapements, mechanical ticker tape clicks, and subtle ascending harmonic chimes.
+
+#### Archetype 7: Long-Form Video Essay & Hybrid Talking-Head (`24fps`, 8+ Min)
+*(Read full specification in `references/long-form-essay-architecture.md`)*
+- **Tone**: Intellectual, conversational, authoritative, high-retention editorial storytelling (Tuan Le, Johnny Harris, Modern Founder Essays).
+- **Canvas & Studio Anchor Harmony**: Derive the single Signal Accent (e.g. `#EC5C00` burnt orange) directly from the host's dominant warm A-roll prop, locked against Cleanroom Paper (`#F8F8F8` / `#F4F4F4`, `1px #E2E2DF` borders) and Matte Obsidian (`#141414` / `#181818` faint graph grid).
+- **Signature Techniques**:
+  - **`24 fps` Cinema Cadence & `3–7s` Alternating Pulse**: A-roll anchors (`1.00x ↔ 1.08x` crisp clause punch-ins) alternate every `3–7s` with full-screen explainer graphics or spoken highlight captions (`24–28px`, max 1 word in `#EC5C00` highlight box).
+  - **Chapter Stepper Roadmaps**: `CHAPTER N` bold grotesque anchor + numbered horizontal node rail (`①—②—③—④—⑤—⑥—⑦`) paired with handwritten marginalia (`Caveat` / marker ink) + stroke-drawn bezier loop arrows (`strokeDashoffset`).
+  - **The 9 Editorial Primitives**: 2-Up / 4-Up asymmetric splits (`VS`), dual-phase inflection crash charts (`#FFFFFF` ➔ `#EC5C00` downturn), full-bleed `#EC5C00` weight-contrast slot-roll cards (`Bold` prefix + `Light` suffix), schematic problem/solution diagrams, interactive modal scrubs, and metric mosaic collapses.
+- **Pacing & Pipeline**: `23.976 / 24 fps`, chunked into `60–90s` chapter renders via `ffmpeg` seam assembly (never a single 15,000-frame browser pass).
+- **Audio Palette**: `-19 LUFS` voice presence over a continuous warm minimal ambient bed (`-30 to -34 dBFS`, `< 1%` dead air), punctuated cleanly by dry tactile clicks/paper slides only on graphic entrances.
 
 ---
 
@@ -330,9 +348,10 @@ Every from-scratch video MUST implement at least **TWO** of the 5 signature kine
 
 ## 4. THE 4-STAGE EXECUTION RUNBOOK (DUAL-PATHWAY)
 
-Whenever tasked with creating or replicating a video, identify your operational pathway immediately:
+Whenever tasked with creating, editing, or replicating a video, identify your operational pathway immediately:
 - **Pathway A (Replication)**: Reference video or cut provided ➔ Execute Dense Frame Forensics (6–10 frames/shot).
 - **Pathway B (From-Scratch Auteur Creation)**: GitHub repo, website URL, product brief, or brand concept provided ➔ Execute The 4-Layer Synthesis System.
+- **Pathway C (Long-Form 8+ Min Hybrid Essay Edit / Build)**: Raw A-roll talking-head video and/or long-form script (8–20+ min) ➔ Execute `references/long-form-essay-architecture.md` (Word-level alignment → Studio Anchor palette extraction → `24fps` `3–7s` alternating cutaways → Chunked `60–90s` chapter renders + `ffmpeg` seam assembly).
 
 ---
 
@@ -344,6 +363,11 @@ Whenever tasked with creating or replicating a video, identify your operational 
 
 #### If Pathway B (Creating From Scratch):
 1. **Interrogate the Product**: Determine the core friction point, the technological breakthrough, the primary interaction loop, and the ultimate value metric.
+
+#### If Pathway C (Long-Form 8+ Min Hybrid Essay Edit / Build):
+1. **Transcript & Beat Map (`3–7s` Pulse)**: Align transcript timestamps via Whisper/STT, slice into `60–90s` chapter chunks, and tag every `3–7s` beat as `A_ROLL`, `A_ROLL_CAPTION` (1-word Signal Accent highlight sweep), or `CUTAWAY_GRAPHIC` (`24 fps`).
+2. **Studio Anchor Palette Extraction**: Extract the single warm Signal Accent directly from the host's physical A-roll anchor prop (e.g., burnt-orange `#EC5C00`), locking Cleanroom Paper (`#F8F8F8`) and Matte Obsidian (`#141414`) around it.
+3. **Chunked Modular Render & Seam Assembly**: Render each `60–90s` chapter/cutaway independently at `24 fps` (`--low-memory-mode` / `--frames-cache-dir`), mix `-19 LUFS` voice + `-32 dBFS` continuous warm ambient bed + selective cutaway arrivals (`< 1%` silence), and assemble via `ffmpeg` (`references/long-form-essay-architecture.md`).
 2. **Lock Archetype**: Explicitly declare **"Selected Archetype: [Name]"** from the 6 World-Class Archetypes.
 3. **Author the 4-Act SaaS Storyboard Arc** (Every beat MUST document all 4 layers):
    - **Act 1: The Monumental Problem Hook (`0.0s – 3.5s`)**:
