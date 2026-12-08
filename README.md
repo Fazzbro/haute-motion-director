@@ -16,7 +16,7 @@ Haute Motion Director (`v3.0.0`) supports three production-grade operational pat
      - **Layer 1: Procedural Atmospheric Backdrops & Optical Shaders** (`saas-procedural-backdrops` & `saas-procedural-gradients`): 6 pure-code SVG/CSS backdrops (Cobalt Studio, Arctic-Blue Horizon, Twilight Wireframe Arcs, Deep Space Floor Glow) or 13 dynamic 60fps canvas shader engines (Melt, Mesh, Silk, Beams, Glow, Ripple) with cryptographic film grain.
      - **Layer 2: Kinetic Typography Architecture** (`saas-kinetic-typography`): 5 signature kinetic type engines (Dynamic Inverted Highlight Box & Fisheye Ribbon Echo, In-Situ Nested Thread Typing, Gary Provost Staccato, Decelerating Odometers, and AST Monospace Streaming).
      - **Layer 3: Tactile Micro-UI Forensics & 3D Stage Choreography**: Authentic window frames, 3D perspective gimbal trajectories, live SVG vector cursor actuation with tactile click depression (`scale: 0.94`), real-time input streaming, and staggered cascades.
-     - **Layer 4: Procedural Non-Fatiguing SFX & Anti-Fatigue Audio** (`saas-code-sfx`): 100% pure Python DSP synthesis (`sfx_engine.py`) with mandatory 8/8 PASS from `audit_sfx.py`.
+     - **Layer 4: Licensed Studio SFX & Beat-Aligned Music** (`saas-code-sfx`): Powered by Cinetic's judged recording catalogue (`sfx.mjs` + `render_mix.mjs`), `leadMs` transient alignment, BPM beat-grid fitting, and `-16 LUFS / -1.5 dBTP` loudness mastering.
 
 3. **Pathway C: Long-Form (8–20+ Min) Hybrid Video Essay Architecture** (`Archetype 7`):
    - Built for `24 fps` talking-head essays combining live studio A-roll with high-retention `3–7s` alternating motion-graphic cutaways (`skills/haute-motion-director/references/long-form-essay-architecture.md`).
@@ -35,7 +35,7 @@ Haute Motion Director (`v3.0.0`) supports three production-grade operational pat
   6. Long-form essay A-roll single-word highlight sweep, color-flood slot roll & handwritten ink marginalia
 - **`saas-procedural-backdrops`** (`skills/saas-procedural-backdrops/SKILL.md`) — 6 pure-code CSS/SVG atmospheric backdrops (electric cobalt studio canvas, obsidian arctic-blue radial horizon, twilight celestial sky with 3D orbital arcs, deep space floor glow, and dashed architectural guideline grids).
 - **`saas-procedural-gradients`** (`skills/saas-procedural-gradients/SKILL.md`) — 13 deterministic 60fps procedural gradient engines (Melt, Mesh, Silk, Beams, Glow, Ripple, Ribbons, Tide, Halo, Horizon, Linear, Radial, Conic), fluted glass optical refraction pass (`glassPass`), film grain noise (`grainPass`), and archetype color palettes for Remotion and HyperFrames.
-- **`saas-code-sfx`** (`skills/saas-code-sfx/SKILL.md`) — Pure-code Python (`NumPy` + `SciPy`) tactile SaaS SFX synthesis engine (16 organic primitives, polymorphic anti-repetition, scale-locking, anti-piercing peak guards) plus an automated 8-gate DSP anti-fatigue auditor.
+- **`saas-code-sfx`** (`skills/saas-code-sfx/SKILL.md`) — Cinetic-powered licensed studio SFX & music curation (`sfx.mjs` + `sfx-catalogue.json` + `music-shortlist.json`), `leadMs` attack alignment, BPM beat-grid fitting, and `render_mix.mjs` (`-16 LUFS / -1.5 dBTP`).
 - **`remotion-markup`** (`skills/remotion-markup/SKILL.md`, upstream `remotion-dev/remotion@4.0.545`) — Official Remotion React markup, animation, transitions, and shutter-angle motion blur (`motion-blur.md`: `<HtmlInCanvasMotionBlur>` and `<TransitionSeries.Transition motionBlur>`).
 
 ## Extending This Plugin

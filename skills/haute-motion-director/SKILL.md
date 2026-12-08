@@ -76,7 +76,7 @@ Audit every storyboard, color token, motion curve, and sound design stem against
 > - **Kinetic Typography & Text Micro-Interactions (`saas-kinetic-typography`)**: MANDATORY for all text animation in From-Scratch creation. When designing or coding opening highlight boxes, inverted expanding text shells, in-situ Reddit/Slack customer review threads with SVG stems, real-time string typing, decelerating odometers, or staccato headline reveals, invoke `../saas-kinetic-typography/SKILL.md`.
 > - **Procedural Backdrops & Atmospheres (`saas-procedural-backdrops`)**: MANDATORY for scene staging in From-Scratch creation. When styling or generating electric cobalt canvases, obsidian arctic-blue radial horizons, twilight celestial skies with 3D orbital wireframe arcs, matrix floor glows, or architectural dashed guidelines purely in CSS/SVG, invoke `../saas-procedural-backdrops/SKILL.md`.
 > - **Procedural Gradients & Optical Shaders (`saas-procedural-gradients`)**: MANDATORY for animated chromatic backgrounds in From-Scratch creation. When animating or coding dynamic 60fps chromatic strata (Melt, Mesh, Silk, Beams, Glow, Ripple, Ribbons, Tide, Halo, Horizon), fluted glass optical refraction passes, or film grain noise in Remotion or HyperFrames, invoke `../saas-procedural-gradients/SKILL.md`.
-> - **Pure-Code SFX (`saas-code-sfx`)**: MANDATORY for audio engineering. For SaaS product demos, UI walkthroughs, and procedural non-fatiguing SFX, invoke `../saas-code-sfx/SKILL.md` to synthesize scale-locked, polymorphic SFX tracks purely in Python and validate them with its automated 8-gate `audit_sfx.py` check before rendering.
+> - **Studio SFX & Music (`saas-code-sfx`)**: MANDATORY for audio engineering. Powered by Cinetic's judged, commercial-safe recording catalogue (`sfx.mjs`), exact `leadMs` transient alignment, BPM beat-grid fitting, and `render_mix.mjs` (`-16 LUFS / -1.5 dBTP`). Never synthesize fake sine chimes or bells—invoke `../saas-code-sfx/SKILL.md` and read `../saas-code-sfx/references/sound-design.md`.
 > - **Motion Blur & Remotion Markup (`remotion-markup`)**: When applying physically-accurate shutter-angle motion blur (`<HtmlInCanvasMotionBlur>` or `<TransitionSeries.Transition motionBlur={{shutterAngle, samples}}>`) or authoring Remotion React compositions, invoke `../remotion-markup/SKILL.md` and read `../remotion-markup/motion-blur.md`.
 > - **Long-Form (8+ Min) Hybrid Video Essays (`references/long-form-essay-architecture.md`)**: MANDATORY when editing or creating 8–20+ minute talking-head essays, founder breakdowns, or hybrid A-roll + motion-graphic explainers (Archetype 7). Covers `24 fps` film cadence, `3–7s` alternating visual pulse, Studio Anchor prop-derived palettes (`#EC5C00` / `#F8F8F8` / `#141414`), dual-font marginalia, the 9 editorial graphic primitives, and the 4-stage chunked render pipeline.
 
@@ -338,11 +338,11 @@ Every from-scratch video MUST implement at least **TWO** of the 5 signature kine
 
 ---
 
-### Layer 4: Procedural Non-Fatiguing SFX & Anti-Fatigue Audio (`saas-code-sfx`)
-**Rule: Never use generic EDM, bleeps, or repetitive whooshes.**
-1. Synthesize a 100% bespoke, scale-locked SFX track using `sfx_engine.py` in Python.
-2. Align transients to exact visual events (aperture snaps on hero reveal, soft felt-mallet chord blooms on thesis holds, two-stage tactile clicks on button depressions, decelerating counter ratchets on odometer ticks).
-3. Require **8/8 PASS** from `audit_sfx.py` (peak $\le -0.8\text{ dBFS}$, crest $\ge 11\text{ dB}$, zero harshness, anti-piercing, and 30% complete acoustic silence).
+### Layer 4: Licensed Studio SFX & Beat-Aligned Music (`saas-code-sfx`)
+**Rule: Never use bells, chimes, glass, coins, sparkles, trailer risers, or synthetic Python sines.**
+1. Pick dry, unpitched, judged studio recordings (`click.hard`, `click.soft`, `key`, `tick`, `paper`, `impact`, `shutter`, `whoosh.short`) via `node <PLUGIN>/skills/saas-code-sfx/scripts/sfx.mjs`.
+2. Pick a curated licensed music bed matched to the film's world (`sfx.mjs shortlist` / `music`) and compute `startFrom` via `sfx.mjs fit --hit <frame> --len <frames>` so the main visual turn lands on a beat/lift.
+3. Align every SFX attack peak (`leadMs`) to its exact visual action frame (`+3 to +9 dB` over the bed), leave the **ending/lockup music-only** (zero SFX), and normalize via `render_mix.mjs` (or Remotion `<Music>` + `<Cues>`) to **`-16 LUFS / -1.5 dBTP`**.
 
 ---
 
@@ -373,26 +373,26 @@ Whenever tasked with creating, editing, or replicating a video, identify your op
    - **Act 1: The Monumental Problem Hook (`0.0s – 3.5s`)**:
      * *Layer 1*: Procedural Atmospheric Backdrop (e.g. Electric Cobalt Canvas with dashed orbital curves).
      * *Layer 2*: Kinetic Typography Style 1 (Inverted expanding highlight box shell).
-     * *Layer 4 SFX*: Felt-mallet `chord_bloom` + `aperture_snap`.
+     * *Layer 4 SFX*: Music bed enters with opener + 1 dry `shutter` / `paper` tap on arrival.
    - **Act 2: The Core Technological Breakthrough (`3.5s – 7.5s`)**:
      * *Layer 1*: Twilight Horizon with 3D Spherical Orbital Meridians or Arctic-Blue Horizon.
      * *Layer 3*: Native UI Window in 3D perspective, live SVG cursor glide + tactile click depression (`scale: 0.94`), real-time input injection.
-     * *Layer 4 SFX*: `tactile_click` + `silk_whoosh` trajectory sweep.
+     * *Layer 4 SFX*: Dry `click.hard` on press + soft `key` ticks (every 2nd–3rd char).
    - **Act 3: Interactive Verification & Feature Deep-Dive (`7.5s – 12.0s`)**:
      * *Layer 1*: Deep Space Navy-to-Cyan Matrix Floor Glow.
      * *Layer 2*: Kinetic Typography Style 4 (Decelerating numerical odometer) or Style 2 (In-situ thread typing).
      * *Layer 3*: Morphing bento panels with staggered cascade entrances (`0.10s` offset).
-     * *Layer 4 SFX*: `counter_ratchet` + `hover_tick` scrub.
+     * *Layer 4 SFX*: Crisp `tick` on state change (1 in 2–3 steps) + `paper` on panel settle.
    - **Act 4: Exponential Scale & Brand Resolve (`12.0s – 16.0s+`)**:
      * *Layer 1*: Architectural Micro-Dot Canvas with registration crosshairs.
      * *Layer 2*: Kinetic Typography Style 1 (Fisheye ribbon echo punch) or Style 3 (Gary Provost staccato).
      * *Layer 3*: App icon, official vector wordmark, and primary CTA button with tactile hover/glint.
-     * *Layer 4 SFX*: Resolving `chord_bloom` + `bubble_cascade` + final `glass_chime`.
+     * *Layer 4 SFX*: **Music only on ending/lockup** (breath gap before main hit, then bed lifts and rings out; zero bells/chimes).
 
 ---
 
 ### Stage 2: Procedural Asset, Audio & Backdrop Engineering
-1. **Audio Synthesis**: Run `sfx_engine.py` via Python (`saas-code-sfx`) using the cue-sheet JSON aligned to the storyboard timestamps. Run `audit_sfx.py` and require **8/8 PASS** before proceeding.
+1. **Licensed Audio & Mix**: Fetch judged SFX + music bed via `sfx.mjs` (`roles`, `get`, `shortlist`, `music`, `fit`) and bake/normalize to `-16 LUFS / -1.5 dBTP` via `render_mix.mjs` (or Remotion `<Music>` + `<Cues>`). Export attribution via `sfx.mjs credits`.
 2. **Procedural Backdrop & Shader Code**: Generate or copy the procedural SVG/CSS backdrops from `saas-procedural-backdrops` or initialize the canvas shader engines from `saas-procedural-gradients`.
 3. **Vector Specimen & UI Assets**: Extract clean vector icons, product mockups, and high-res UI elements with zeroed padding.
 
@@ -417,7 +417,7 @@ Whenever tasked with creating, editing, or replicating a video, identify your op
    - [ ] *Did any headline fade in as a static block without kinetic syllable or word staging?* ➔ **REJECT & Inject `saas-kinetic-typography`.**
    - [ ] *Did the video employ at least two kinetic typography styles from `saas-kinetic-typography`?* ➔ **MANDATORY.**
    - [ ] *Did interactive clicks have tactile scale depression (`scale: 0.94`) and state morphs?* ➔ **MANDATORY.**
-   - [ ] *Did the audio pass all 8 gates of `audit_sfx.py`?* ➔ **MANDATORY.**
+   - [ ] *Did the audio use dry, judged recordings from `sfx.mjs` with zero bells/chimes and music-only ending (`-16 LUFS / -1.5 dBTP`)?* ➔ **MANDATORY.**
 4. Run dense in-between snapshots across active transition moments (`--at`, `--range`) to verify in-between motion.
 5. Run `npx hyperframes render --quality looks -o output.mp4`.
 6. Inspect the rendered output with `ffprobe` to ensure exact frame duration, audio synchronization, and zero dropped frames.
