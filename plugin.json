@@ -1,8 +1,8 @@
 {
   "name": "haute-motion-director",
   "displayName": "Haute Motion Director",
-  "version": "3.1.0",
-  "description": "Zero-slop motion graphics, SaaS product launch direction, and 8+ minute long-form hybrid video essay editing/architecture (`24fps` A-roll + editorial explainers), bundling Remotion markup/motion blur, kinetic typography, procedural studio backdrops, procedural animated gradients, and Cinetic-powered licensed studio SFX + beat-aligned music across 7 auteur archetypes.",
+  "version": "3.2.0",
+  "description": "Zero-slop motion graphics, SaaS product launch direction, and 8+ minute long-form hybrid video essay editing/architecture (`24fps` A-roll + editorial explainers), bundling Remotion markup/motion blur, kinetic typography, procedural studio backdrops, Reverie (`reverie-gradients.netlify.app`) 60fps animated gradients as default, and Cinetic-powered licensed studio SFX + beat-aligned music across 7 auteur archetypes.",
   "suggestedPrompts": [
     "Direct and code a zero-slop SaaS product launch video in HyperFrames or Remotion",
     "Edit or create an 8+ minute hybrid talking-head video essay with 24fps editorial motion graphics",
