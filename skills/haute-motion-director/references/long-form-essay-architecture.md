@@ -8,8 +8,8 @@ Use this blueprint whenever editing or generating **8+ minute talking-head video
 
 ## 1. Macro Rhythm & Frame-Rate Law
 
-### A. 24fps Editorial Cadence (`23.976 fps`)
-- Always author and render long-form essays at **`24 fps` (`24000/1001` or integer `24`)**, never `60 fps`.
+### A. 24fps Editorial Cadence (Locked Integer `24 fps` CFR)
+- Always normalize source A-roll and render long-form cutaways at **locked integer `24 fps` CFR** (`-r 24 -vsync cfr`), never `60 fps` and never mixing `23.976` (`24000/1001`) with integer `24` (a `0.1%` clock mismatch causes `1.2s` of cumulative drift over 20 minutes).
 - **Why:**
   1. Reduces a 10-minute render from `36,000` frames down to `14,400` frames (**60% faster renders** and dramatically lower memory pressure).
   2. Matches A-roll cinema shutter cadence so motion-graphic cutaways feel unified with the speaker's camera motion rather than sterile 60Hz UI recordings.
@@ -84,21 +84,35 @@ Rotate intentionally across these 9 functional compositions so a 10-minute video
 
 Never attempt to render `12,000–30,000` frames in a single headless Chromium pass (causes OOM or protocol timeouts). Always execute long-form edits through this **4-Stage Chunked Pipeline**:
 
-### Stage 1: Transcript & Beat Map (`timeline_map.json`)
-- Extract audio (`16kHz` mono WAV) and run local word-level alignment (`faster-whisper` / `whisper.cpp` / `WhisperLive`) to generate word timestamps.
-- Slice the 8–20 minute timeline into **Chapter Chunks** (`60s–90s` each) and mark every `3–7s` pulse as one of three shot types:
-  - `A_ROLL` (raw talking head + optional `1.06x` punch-in),
-  - `A_ROLL_CAPTION` (talking head + spoken highlight overlay),
-  - `CUTAWAY_GRAPHIC` (standalone HyperFrames/Remotion composition rendered at `24 fps`).
+### Stage 1: CFR Normalization, Language-Aware Alignment & Beat Map (`timeline_map.json`)
+- **1. Lock Master Timebase First (Zero VFR / `23.976` vs `24` Drift):**
+  - Probe source A-roll (`ffprobe -v error -show_entries stream=codec_type,r_frame_rate,avg_frame_rate,start_time -of json <input>`).
+  - If source is Variable Frame Rate (VFR) or has non-zero `start_time`, normalize once to a **Constant Frame Rate (CFR)** integer-`24 fps` (`-r 24 -vsync cfr`) master intermediate before any timestamping or slicing. **Never mix `23.976` (`24000/1001`) audio/video clocks with `24.000` composition math**—a `0.1%` mismatch drifts by **`1.2 seconds`** over a 20-minute video!
+- **2. Language-Aware Cue Timing (NO Transcription for Non-English Videos):**
+  - Extract `16kHz` mono WAV from the **normalized CFR master** (never from an un-normalized VFR source).
+  - **English Videos**: Run local alignment (`faster-whisper --language en --vad_filter True` or `whisperx`) to generate `timeline_map.json` word timestamps and `A_ROLL_CAPTION` cues.
+  - **Non-English Videos — DO NOT GENERATE TRANSCRIPTION**: Never run Whisper/STT transcription or generate `A_ROLL_CAPTION` / spoken subtitle overlays on non-English audio. Instead, build `timeline_map.json` purely from **acoustic speech-onset & pause detection** (`ffmpeg silencedetect` / Silero VAD / RMS energy envelope) and any user-provided topic/cue notes, snapping each `CUTAWAY_GRAPHIC` `START` to a verified acoustic phrase onset (`-80ms` pre-roll anticipation) and using `A_ROLL` + `CUTAWAY_GRAPHIC` only.
+  - **Chunked Relative Offsets**: Never pass a 20-minute audio file to an LLM or rely on cumulative frame counts across chapters; anchor every cutaway's `startSec` and `durationSec` to **absolute master seconds** from `timeline_map.json`.
+- **3. Beat Map (`3–7s` Pulse):**
+  - Slice the 8–20 minute timeline into **Chapter Chunks** (`60s–90s` each) and mark every `3–7s` pulse as:
+    - `A_ROLL` (raw talking head + optional `1.06x` punch-in),
+    - `A_ROLL_CAPTION` (talking head + spoken highlight overlay),
+    - `CUTAWAY_GRAPHIC` (standalone HyperFrames/Remotion composition rendered at exact `24 fps` matching `durationSec`).
 
-### Stage 2: Chunked Rendering at `24 fps`
-- Author each chapter (`chapters/ch1.html` .. `chapters/ch7.html`) or modular graphic beat as an independent composition locked to exact durations matching the A-roll cut points.
+### Stage 2: Chunked Rendering at `24 fps` (Exact Frame Math)
+- Author each chapter (`chapters/ch1.html` .. `chapters/ch7.html`) or modular graphic beat as an independent composition locked to exact `Math.round(durationSec * 24)` frames (using the exact same `24` integer fps as the normalized master).
 - Render each graphic cutaway individually via `hyperframes render --fps 24 --quality delivery --low-memory-mode` (or Remotion `--range` chunks). Keep reusable templates (`ChapterStepper`, `SignalFloodSwap`, `InflectionGraph`, `AnnotatedDoc`, `HighlightCaption`) parameterized by JSON props/variables so 40+ cutaways across a 10-minute film render rapidly and consistently.
 
-### Stage 3: Lossless Seam Assembly (`ffmpeg`)
-- Normalize A-roll voice to `-19 LUFS` and mix with the `-32 dBFS` continuous warm ambient bed + cue-aligned dry SFX (`ffmpeg -filter_complex amix/loudnorm`).
-- Composite graphic cutaways and transparent `A_ROLL_CAPTION` overlays onto the continuous A-roll audio/video master using exact timestamp ranges (`enable='between(t,START,END)'` or frame-accurate concat at I-frame / re-encoded seam boundaries at identical `24000/1001` fps & `bt709` color space).
+### Stage 3: Zero-Drift Master Clock Overlay Assembly (`ffmpeg`)
+- **CRITICAL — NEVER `concat -c copy` at I-frames** and **NEVER slice-and-rejoin the voice track** across 20+ cutaways (keyframe snapping accumulates `0.5s–2.0s` of early/late desync by the end of a long-form video).
+- Keep the normalized CFR A-roll (`[0:v]`) and continuous mixed audio (`-19 LUFS` voice + `-32 dBFS` warm ambient bed + cue-aligned dry SFX) as the **single continuous master timeline**.
+- Composite each rendered cutaway (`[k:v]`) directly onto `[0:v]` at its exact absolute `START` timestamp using `itsoffset` + `overlay`:
+  ```text
+  -itsoffset START -i cutaway_k.mp4 ...
+  [base][k:v]overlay=enable='between(t,START,END)':eof_action=pass[vnext]
+  ```
+  *(Or `-filter_complex` with `setpts=PTS-STARTPTS+START/TB` per cutaway before `overlay=shortest=0:eof_action=pass`.)* This guarantees **0.00s cumulative drift** from `00:00` to `30:00+`.
 
-### Stage 4: Multi-Point Verification (Per Chapter)
-- Verify every chapter boundary (`+/- 2` frames around chapter stepper transitions and A-roll ↔ cutaway switches) with dense 6fps contact sheets.
-- Verify overall audio LUFS (`-18` to `-20 LUFS`), peak (`<= -1.0 dBTP`), and confirm zero dead-air drops (`< -45 dBFS` `< 1.5%`) across the full runtime.
+### Stage 4: Multi-Point Sync & A/V Verification (Per Chapter + Late-Video Audit)
+- **Speech-to-Graphic Sync Check (Mandatory)**: Sample at least **3 cutaways** from early (`~1m`), mid (`~5m`), and late (`~10m+`) timestamps. Extract the `±1.5s` audio transcript/onset window around `START` and inspect frames at `START - 4f`, `START`, `START + 6f` to confirm the graphic lands **on the exact spoken phrase** (within `±120ms`), not early or late.
+- Verify chapter boundaries (`+/- 2` frames) with dense 6fps contact sheets, overall audio LUFS (`-18` to `-20 LUFS`), peak (`<= -1.0 dBTP`), and dead-air `< 1.5%`.
