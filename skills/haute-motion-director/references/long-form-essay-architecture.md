@@ -42,13 +42,13 @@ Instead of inventing detached tech palettes (which make cutaways feel pasted in 
 
 ---
 
-## 3. Dual-Font Typographic System (Authority + Marginalia)
+## 3. Dual-Font Typographic System (ZetaShot Built-In Fonts Only)
 
-Pair **two deliberately contrasting voices** (never mix more than two):
-1. **Structural Display & UI (`Inter` / `Geist`, tight tracking `-0.03em` to `-0.045em`)**:
-   - **Chapter Headers:** Bold uppercase (`CHAPTER 1`) anchored above a `2px` centered short horizontal underline rule.
-   - **Full-Bleed Color Flood Statements:** Pair Bold `700` fixed prefix + Light `300` dynamic suffix on a `#EC5C00` canvas (`"Your content structure: Video ads"`).
-2. **Human Marginalia (`Caveat` / handwritten marker, paired with SVG ink arrows)**:
+Pair **two deliberately contrasting voices from ZetaShot's built-in font roster** (never import `Inter` or `Caveat`):
+1. **Structural Display & UI (`Sora`, `SF Pro Display`, or `Helvetica`, tight tracking `-0.03em` to `-0.045em`)**:
+   - **Chapter Headers:** Bold uppercase (`CHAPTER 1`) in `'Sora'` / `'Helvetica'` anchored above a `2px` centered short horizontal underline rule.
+   - **Full-Bleed Color Flood Statements:** Pair `'Sora'` Bold `700` fixed prefix + `'Sora'` Light `300` dynamic suffix on a `#EC5C00` canvas (`"Your content structure: Video ads"`).
+2. **Editorial Marginalia (`Poppins` italic `400/600`, paired with SVG ink arrows)**:
    - Used *exclusively* for spoken side-notes, chart callouts (`"Costing them -$$$$$$"`), step-rail sub-headlines, and curved arrow annotations (`"no explainer video needed"`, `"You can win $1M"`, `"understand why customers buy"`).
    - **Entrance Physics:** Reveal word-by-word with a soft leading edge (`opacity: 0.45 → 1.0`, crisp stagger `70ms–110ms/word`) while bezier arrow paths draw simultaneously via `stroke-dashoffset`.
 

@@ -1,6 +1,6 @@
 # Non-Fatiguing Audio & Sound Design Reference
 
-> **Executable Pure-Code SFX Engine**: This plugin ships with the sibling **`saas-code-sfx`** skill (`../../saas-code-sfx/SKILL.md`), which implements these exact anti-fatigue & anti-piercing rules in deterministic Python (`scripts/sfx_engine.py`) and enforces them automatically via an 8-gate DSP auditor (`scripts/audit_sfx.py`). Use it whenever synthesizing SaaS UI/motion SFX in code.
+> **Executable Licensed Audio & Mixing Engine**: This plugin ships with the sibling **`saas-code-sfx`** skill (`../../saas-code-sfx/SKILL.md`), powered by `scripts/sfx.mjs` (curated commercial-safe recordings with exact `leadMs` attack offsets + BPM beat-grid fitting) and `scripts/render_mix.mjs` (`-16 LUFS / -1.5 dBTP` mastering). Use it instead of synthetic sines or stock bells/chimes.
 
 ## 1. Why Typical AI Video Audio Causes Listener Fatigue
 
@@ -58,6 +58,7 @@ To ensure the audio is pleasant on both studio monitors and phone speakers:
 - **Low-Cut (High-Pass)**: Filter out everything below 35 Hz on SFX to prevent subwoofer mud.
 - **High-Shelf Cut**: Attenuate frequencies above 7 kHz on HUD clicks by `-4dB` to `-8dB` to eliminate harsh ear-fatiguing transients.
 - **Mid-Range Notch**: Dip `-2.5dB` at 2.5 kHz to 3.5 kHz (the human ear's most sensitive and easily fatigued frequency band).
+- **Dialogue + Music Ducking (When Narration Is Present)**: Keep voice at `-18 to -19 LUFS` (`HPF 85Hz`, `+1.5dB` presence at `2.5–4 kHz`), and smoothly duck the music bed `-14 to -18 dB` (`120ms` attack / `450ms–650ms` release) so speech cuts through cleanly without pumping.
 
 ---
 

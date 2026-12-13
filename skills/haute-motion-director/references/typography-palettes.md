@@ -31,26 +31,28 @@ Pick **at most ONE** accent per film:
 
 ---
 
-## 2. Typographic Hierarchy & Metric Standards
+## 2. ZetaShot Built-In Font Mandate & Hierarchy (STRICT FONT LOCK)
 
-### The Dual-Font System:
-High-end motion graphics rely on the contrast between an **engineered Swiss grotesk** and a **precision technical monospace**.
+**ONLY use ZetaShot's built-in font family roster** across every scene, title, UI rebuild, caption, and graphic cutaway. **NEVER** invent or import external fonts such as `Inter`, `Söhne`, `Neue Haas Grotesk`, `Playfair`, `Editorial New`, `Space Mono`, `Caveat`, `Fira Code`, or `BM mini`.
 
-1. **Primary Voice**: `Inter`, `Söhne`, or `Neue Haas Grotesk`
-   - Weight: `400` (Regular) or `500` (Medium). **Avoid 700/800 bold walls** which look like loud amateur ads.
-   - Large Headlines (`56px – 72px`):
-     - `letter-spacing: -0.035em` to `-0.045em` (tight tracking).
-     - `line-height: 1.0` to `1.08`.
-   - Small Labels (`14px – 18px`):
-     - `letter-spacing: -0.015em`.
-     - `line-height: 1.3`.
+### Approved ZetaShot Built-In Fonts (`BuiltinFontFamily` + Shell Telemetry)
+| Font Family | Weights Loaded | Personality & Visual Role | Best Archetypes |
+| :--- | :--- | :--- | :--- |
+| **`Sora`** *(Default)* | `100..800` | Geometric tech grotesk with wide apertures; crisp from light `300` subheads to heavy `800` hooks | Archetypes 1, 5, 7 (product launches, essays, light/bold swaps) |
+| **`SF Pro Display`** | `400`, `600`, `700` | Native neo-grotesk UI precision; tight `-0.025em` to `-0.04em` tracking for app screens & captions | Archetypes 1, 7 (SaaS UI, in-frame captions, live typing) |
+| **`Helvetica`** / **`Helvetica Neue`** | `400`, `700` | Pure Swiss modernist discipline; neutral baseline for cropped architectural type & benchmark tables | Archetypes 4, 8 (Swiss monograph, TypeSafe CAD blueprints) |
+| **`Poppins`** | `400..900` + `italic 400/600` | High-impact circular geometric display (`700–900`) & clean italic accents (`italic 400/600`) for pull-quotes/marginalia | Archetypes 2, 4, 6, 7 (odometers, editorial italics, callouts) |
+| **`Geist`** *(Optional UI/Dev)* | `300..700` | Clean technical developer sans paired with `JetBrains Mono` in dev-tool overlays | Archetypes 3, 8 (CLI overlays, technical docs) |
+| **`JetBrains Mono`** *(Code/HUD Only)* | `400`, `500`, `600` | Strictly reserved for real CLI terminal commands, AST syntax streams, and CAD coordinate telemetry | Archetypes 2, 3, 5, 8 (`X: 490.22`, CLI prompts, benchmarks) |
 
-2. **Metadata & HUD Voice**: `JetBrains Mono`, `SF Mono`, or `Space Mono`
-   - Weight: `400`.
-   - Size: `10px – 12px`.
-   - Casing: `uppercase`.
-   - `letter-spacing: 0.12em` to `0.20em` (widely tracked for technical precision).
-   - Usage: Coordinate readouts (`X: 490.22 Y: 150.04`), specimen indices (`REF: SCYPHOZOA-04`), scale markers (`100 µm`).
+### Metric & Tracking Rules
+1. **Display Headlines (`56px – 118px`)**:
+   - Family: `'Sora'`, `'Helvetica'`, `'SF Pro Display'`, or `'Poppins'` (`400–700`, avoid muddied all-caps `900` slabs unless doing an intentional Swiss crop).
+   - `letter-spacing: -0.03em` to `-0.045em`; `line-height: 1.0` to `1.08`.
+2. **Marginalia & Editorial Side-Notes**:
+   - Use `'Poppins'` (`font-style: italic; font-weight: 400` or `600`) instead of external brush/serif fonts like `Caveat` or `Playfair`.
+3. **Metadata & Genuine Code Telemetry**:
+   - Family: `'JetBrains Mono'` (`10px – 12px`, `uppercase`, `letter-spacing: 0.12em` to `0.20em`). Never use monospace for general consumer headlines or hero copy.
 
 ---
 

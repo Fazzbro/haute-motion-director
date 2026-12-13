@@ -3,10 +3,10 @@ name: haute-motion-director
 description: >-
   Zero-Slop High-End Motion Graphics & Video Art Director Skill for HyperFrames and Remotion.
   Directs, edits, storyboards, and codes auteur-grade short-form product launches AND
-  long-form (8+ minute) hybrid talking-head video essays across 7 world-class design
+  long-form (8+ minute) hybrid talking-head video essays across 8 world-class design
   archetypes. Enforces: (1) The Haute Motion Constitution & 70+ Negative Aesthetic Constraints,
-  (2) The 7-Archetype Creative System (including Archetype 7: 24fps Long-Form Editorial Essay
-  & A-Roll Motion Architecture), (3) Archetype-Specific Non-Fatiguing Audio Architecture,
+  (2) The 8-Archetype Creative System (including Archetype 7: 24fps Long-Form Editorial Essay
+  & Archetype 8: TypeSafe Architectural Blueprint Launch Film), (3) Archetype-Specific Non-Fatiguing Audio Architecture,
   (4) High-Density Continuous Motion Forensics (6-10 frames/shot), and (5) Chunked Long-Form
   8-20+ Minute Hybrid A-Roll + Motion Graphics Production Pipelines.
 version: 3.0.0
@@ -24,6 +24,12 @@ triggers:
   - long form video essay
   - youtube essay motion graphics
   - hybrid a-roll explainer
+  - imzache style
+  - replicate imzache
+  - instagram reel edit
+  - 2.5d animation reel
+  - mixed media reel
+  - edit like imzache
 ---
 
 # Haute Motion Director (`SKILL.md` — Multi-Archetype Auteur Edition)
@@ -78,13 +84,17 @@ Audit every storyboard, color token, motion curve, and sound design stem against
 > - **Reverie Procedural Gradients & Optical Shaders (`saas-procedural-gradients`)**: **DEFAULT animated gradient engine** (powered by Reverie — `https://reverie-gradients.netlify.app` / `Fazzbro/reverie`). Whenever a scene uses an animated chromatic backdrop, ALWAYS use Reverie's `gradient_renderer.js` / `ProceduralGradient.tsx` (`melt`, `mesh`, `silk`, `beams`, `glow`, `ripple`, `ribbons`, `tide`, `halo`, `horizon`, `grain: 20`, `speed: 60`) with Reverie's 6-stop palettes—never hand-coded CSS gradients. Invoke `../saas-procedural-gradients/SKILL.md`.
 > - **Studio SFX & Music (`saas-code-sfx`)**: MANDATORY for audio engineering. Powered by Cinetic's judged, commercial-safe recording catalogue (`sfx.mjs`), exact `leadMs` transient alignment, BPM beat-grid fitting, and `render_mix.mjs` (`-16 LUFS / -1.5 dBTP`). Never synthesize fake sine chimes or bells—invoke `../saas-code-sfx/SKILL.md` and read `../saas-code-sfx/references/sound-design.md`.
 > - **Motion Blur & Remotion Markup (`remotion-markup`)**: When applying physically-accurate shutter-angle motion blur (`<HtmlInCanvasMotionBlur>` or `<TransitionSeries.Transition motionBlur={{shutterAngle, samples}}>`) or authoring Remotion React compositions, invoke `../remotion-markup/SKILL.md` and read `../remotion-markup/motion-blur.md`.
+> - **`imzache` Mixed-Media Reel Director (`imzache-reel-director`)**: MANDATORY when editing or creating Instagram Reels / mixed-media shorts in `@imzache`'s style (`4:3` `1440×1080` or `9:16` source match, `20–45 cuts/min` cadence, whip-blur openers, feathered behind-head typography, bento memory walls, slit-bar shutter reveals, radar photo fans, 3D page-turns, tilted SaaS UIs, and photorealistic photo/video synthesis via **Google Flow in Ego (`ego-browser`)** or `image-generator`). Invoke `../imzache-reel-director/SKILL.md`.
 > - **Long-Form (8+ Min) Hybrid Video Essays (`references/long-form-essay-architecture.md`)**: MANDATORY when editing or creating 8–20+ minute talking-head essays, founder breakdowns, or hybrid A-roll + motion-graphic explainers (Archetype 7). Covers `24 fps` film cadence, `3–7s` alternating visual pulse, Studio Anchor prop-derived palettes (`#EC5C00` / `#F8F8F8` / `#141414`), dual-font marginalia, the 9 editorial graphic primitives, and the 4-stage chunked render pipeline.
+> - **Architectural Blueprint & Founder Launch Film (`references/blueprint-launch-archetype.md`)**: MANDATORY for TypeSafe/Diogo-style 24fps technical launch films and developer announcements (Archetype 8). Covers the 3-surface polarity (Cleanroom Grid, Dithered Rose Field `#EA739B` + stippled halftone orbs, Pitch-Black Crosshair `+`), CAD `⌜ ⌟` corner-bracket callouts, pixel-block transitions, 2-up terminal races, barrel-distorted `6x6` token matrices, isometric voxel bars, highlighted benchmark tables, and progressive highlight disclaimers.
+> - **Creative Editing Grammar & Finishing (`references/creative-editing-grammar.md`)**: MANDATORY across every cut (short-form, Reels, and long-form). Covers the 5-beat narrative spine, J-cuts/L-cuts (`0.20s–0.60s` audio pre-lap/tail), carried motion joins, dialogue EQ + smooth sidechain music ducking, motion blur thresholds, and `cine3 probe`/`loudnorm` delivery QC gates.
 
 ### D. UI Component & Layout Bans (The Anti-SaaS Slop Rules)
-19. **NEVER** use floating stadium pill badges (`border-radius: 999px`) or capsule containers as category/feature eyebrows above headlines (e.g. `SMART FORMATTING ENGINE`, `● SYSTEM-WIDE DICTATION`). If an eyebrow or category tag is needed, use pure, unboxed typography (a quiet, small uppercase sans-serif line in `Inter` or an editorial serif with no capsule container).
+19. **NEVER** use floating stadium pill badges (`border-radius: 999px`) or capsule containers as category/feature eyebrows above headlines (e.g. `SMART FORMATTING ENGINE`, `● SYSTEM-WIDE DICTATION`). If an eyebrow or category tag is needed, use pure, unboxed typography (a quiet, small uppercase sans-serif line in `SF Pro Display` or `Sora` with no capsule container).
 20. **NEVER** add glowing colored LED indicator dots (`●` with `box-shadow: 0 0 8px #22c55e`) inside pills or next to labels as pseudo-telemetry decoration in consumer or productivity software.
 21. **NEVER** construct artificial "Before-and-After" or "Diff" comparison cards with color-coded red (`rgba(239, 68, 68, 0.3)`) and green (`rgba(34, 197, 94, 0.4)`) borders, corner metadata labels (`RAW / UNFILTERED` vs `CLEAN / FORMATTED`), and strikethrough text on filler words (`~~um~~`, `~~uh~~`). This looks like a cheap Canva infographic. Show intelligence and transformations organically inside the real native application window (real cursor backspacing, typing replacement, or inline morphing) or through clean typographic cut-ins.
-22. **NEVER** force monospace typography (`Space Mono`, `Courier`, `JetBrains Mono`) into non-developer consumer software headers, feature pills, or marketing callouts. Monospace is strictly reserved for genuine code syntax, terminal CLIs, or authentic financial ticker data.
+22. **NEVER** force monospace typography (`JetBrains Mono`) into non-developer consumer software headers, feature pills, or marketing callouts. Monospace is strictly reserved for genuine code syntax, terminal CLIs, or authentic financial ticker data.
+22b. **ZETASHOT BUILT-IN FONT LOCK (MANDATORY)**: Across every composition, **ONLY** use ZetaShot's built-in font families (`Sora`, `SF Pro Display`, `Helvetica` / `Helvetica Neue`, `Poppins`, plus `Geist` and `JetBrains Mono` strictly for developer UI/CLI telemetry; see `references/typography-palettes.md`). External fonts (`Inter`, `Playfair`, `Editorial New`, `Caveat`, `Space Mono`, `Söhne`, `Neue Haas`, `BM mini`, `Fira Code`) are strictly forbidden.
 
 ### E. Motion Capture & Static Analysis Bans (The Anti-Screenshot Trap)
 23. **NEVER analyze motion by sparse static snapshots alone**: Sampling only 1 or 2 static screenshots per scene or at arbitrary multi-second intervals creates a catastrophic "static slide" blind spot. It captures resting layouts but completely blinds the director to in-between motion graphics: active UI feed scrolling, live ticker counters, micro-interaction click presses, staggered cascades, and kinetic typographic pacing.
@@ -94,9 +104,9 @@ Audit every storyboard, color token, motion curve, and sound design stem against
 
 ---
 
-## 2. THE 7 WORLD-CLASS MOTION ARCHETYPES
+## 2. THE 8 WORLD-CLASS MOTION ARCHETYPES
 
-Before writing a single line of code, select **EXACTLY ONE** of these 7 archetypes based on the subject matter:
+Before writing a single line of code, select **EXACTLY ONE** of these 8 archetypes based on the subject matter:
 
 ```
 +---------------------------------------------------------------------------------------+
@@ -133,6 +143,10 @@ Before writing a single line of code, select **EXACTLY ONE** of these 7 archetyp
 |    Explainer (24fps) | A-Roll + Diagrams (Tuan Le) | paper/carbon palette, 1-word     |
 |                      |                             | highlight captions, chap. steppers|
 +----------------------+-----------------------------+----------------------------------+
+| 8. Architectural     | Technical Founder Launches, | Cleanroom grid / Dithered rose   |
+|    Blueprint Launch  | AI Infra Demos, Benchmarks  | #EA739B / Black + grid, CAD `⌜ ⌟`|
+|    Film (24fps)      | (TypeSafe AI / Diogo style) | brackets, pixel wipe, 2-up race  |
++----------------------+-----------------------------+----------------------------------+
 ```
 
 ---
@@ -163,7 +177,7 @@ Before writing a single line of code, select **EXACTLY ONE** of these 7 archetyp
 - **Canvas**: Anodized bead-blasted aluminum (`#E2E2E0`), warm textured matte plastic (`#DCD6CD`), or matte carbon (`#141416`).
 - **Signature Techniques**:
   - **Orthographic Technical CAD Viewports**: 2D technical drawings with dashed dimension callouts (`124.5 mm`), cross-sections, and exploded component diagrams.
-  - **LED Dot-Matrix & Segmented Displays**: Animated 5x7 dot-matrix grids, 7-segment LED counters, and bitmap fonts (`BM mini`).
+  - **LED Dot-Matrix & Segmented Displays**: Animated 5x7 dot-matrix grids, 7-segment LED counters, and crisp uppercase `'JetBrains Mono'` / `'Sora'` readouts.
   - **Rotary Dials & Pushbuttons**: Stepped mechanical knobs clicking through angle increments (`rotate: 45deg, 90deg, 135deg`) with physical zero-overshoot easing.
   - **Mechanical Step-Sequencer Rhythm**: Animations lock strictly to musical eighth-note / sixteenth-note grids. Every cut happens on a beat drop.
 - **Pacing**: Rigid 120 BPM clockwork. No mushy bezier curves—pure mechanical snap.
@@ -187,7 +201,7 @@ Before writing a single line of code, select **EXACTLY ONE** of these 7 archetyp
   - **Monumental Typography**: Massive headlines (`font-size: 160px – 280px`) filling the entire canvas, cropped intentionally at frame boundaries.
   - **Extreme Tracking Elasticity**: Words expanding from tightly packed negative tracking (`-0.05em`) to widely spaced cinematic tracks (`0.25em`).
   - **Architectural Grid Systems**: Visible hairline grid rulers (`1px solid rgba(0,0,0,0.1)`), baseline grids, and classic typographic registration crosshairs.
-  - **Editorial Footnotes & Pull-Quotes**: Fine italic serif accents (`Editorial New`, `Playfair`) contrasting against stark grotesk typography.
+  - **Editorial Footnotes & Pull-Quotes**: Crisp italic accents in `'Poppins'` (`italic 400/600`) contrasting against stark `'Helvetica'` grotesk headlines.
 - **Pacing**: Dramatic, tense typographic holds ($2.0\text{s} - 3.5\text{s}$ of stillness) punctuated by explosive, jarring single-frame cuts.
 - **Audio Palette**: Solo grand piano chords with long acoustic decay, bowed acoustic cello, deep resonant sub-bass drones, and tactile heavy book paper flips.
 
@@ -219,10 +233,20 @@ Before writing a single line of code, select **EXACTLY ONE** of these 7 archetyp
 - **Canvas & Studio Anchor Harmony**: Derive the single Signal Accent (e.g. `#EC5C00` burnt orange) directly from the host's dominant warm A-roll prop, locked against Cleanroom Paper (`#F8F8F8` / `#F4F4F4`, `1px #E2E2DF` borders) and Matte Obsidian (`#141414` / `#181818` faint graph grid).
 - **Signature Techniques**:
   - **`24 fps` Cinema Cadence & `3–7s` Alternating Pulse**: A-roll anchors (`1.00x ↔ 1.08x` crisp clause punch-ins) alternate every `3–7s` with full-screen explainer graphics or spoken highlight captions (`24–28px`, max 1 word in `#EC5C00` highlight box).
-  - **Chapter Stepper Roadmaps**: `CHAPTER N` bold grotesque anchor + numbered horizontal node rail (`①—②—③—④—⑤—⑥—⑦`) paired with handwritten marginalia (`Caveat` / marker ink) + stroke-drawn bezier loop arrows (`strokeDashoffset`).
+  - **Chapter Stepper Roadmaps**: `CHAPTER N` bold `'Sora'` / `'Helvetica'` anchor + numbered horizontal node rail (`①—②—③—④—⑤—⑥—⑦`) paired with `'Poppins'` (`italic 400/600`) marginalia + stroke-drawn bezier loop arrows (`strokeDashoffset`).
   - **The 9 Editorial Primitives**: 2-Up / 4-Up asymmetric splits (`VS`), dual-phase inflection crash charts (`#FFFFFF` ➔ `#EC5C00` downturn), full-bleed `#EC5C00` weight-contrast slot-roll cards (`Bold` prefix + `Light` suffix), schematic problem/solution diagrams, interactive modal scrubs, and metric mosaic collapses.
 - **Pacing & Pipeline**: `23.976 / 24 fps`, chunked into `60–90s` chapter renders via `ffmpeg` seam assembly (never a single 15,000-frame browser pass).
 - **Audio Palette**: `-19 LUFS` voice presence over a continuous warm minimal ambient bed (`-30 to -34 dBFS`, `< 1%` dead air), punctuated cleanly by dry tactile clicks/paper slides only on graphic entrances.
+
+#### Archetype 8: Architectural Blueprint & Founder Launch Film (`24fps`, TypeSafe AI / Jev Style)
+*(Read full specification in `references/blueprint-launch-archetype.md`)*
+- **Tone**: Technical authority, sharp editorial wit, zero-fluff engineering rigor (Diogo Almeida / TypeSafe AI).
+- **3-Surface Polarity**: Cleanroom White Grid (`#FFFFFF` / `1px` `#EAEAEA` + rose highlight `#F0759D`), Floyd-Steinberg Dithered Rose Field (`#EA739B` + stippled `#380E1E` corner halftone orbs), and Pitch-Black Crosshair Matrix (`#000000` + `+` crosshairs / 3D wireframe floor).
+- **Signature Motion Primitives (12 Devices)**:
+  - **CAD Reticle Callout + Leader Line**: Wireframe box pinned to speaker via diagonal leader line ending in `T`-stop, `↳` tree lines, and outer `⌜ ⌟` registration corner brackets.
+  - **Pixel-Block Mosaic Transitions**: `8–10` frame binary tile wipes between A-roll and white/rose canvases (no blurry dissolves).
+  - **Interactive Technical Proofs**: Horizontal node-link schematic chains (`RLHF` → logos), `3D` tilted rotating flaw stacks, sharp-corner frosted A-roll word chips, `2-up` synchronized terminal races with bottom CAD keycap labels, barrel-distorted `6x6` sequential-vs-parallel token matrices, isometric voxel confidence histograms, highlighted benchmark tables beside pinned A-roll portraits, crosshair-spine flush alignment, and progressive voice-synced highlight disclaimers.
+- **Audio & Cadence**: `24 fps`, dynamic cinema range (`~ -19.5 LUFS`, `LRA ~14 LU`), sharp rhythmic graphic arrivals paired with live studio A-roll (costume resets per act).
 
 ---
 
@@ -311,7 +335,7 @@ Every scene authored from scratch MUST implement an atmospheric environment from
 **Rule: Multi-word phrases, headlines, and metrics can NEVER fade in as a single static block or subtitle.**  
 Every from-scratch video MUST implement at least **TWO** of the 5 signature kinetic typography styles across its narrative arc:
 1. **Style 1: The Cobalt Dynamic Highlight Box & Fisheye Ribbon Echo**:
-   - Solid grotesque ink (`Inter`, `-0.045em` tracking, tight line-height `1.02`).
+   - Solid grotesque ink (`'Helvetica'` or `'Sora'`, `-0.045em` tracking, tight line-height `1.02`).
    - Rather than colored text, wrap key words inside an expanding inverted solid white box (`.highlight-shell`: `background: #FFFFFF; color: #3241CF`) that expands its width via `scaleX: 0 → 1` synced to spoken/audio syllable cadence.
    - Ghost word drift (`x: 0 → -120px`, `opacity: 1 → 0.18`) on camera pan.
    - Climactic punch into a 5-row curved cylindrical ribbon echo (`center row: 148px; flanking rows: 112px, 86px with 0.55/0.25 opacity`).
@@ -362,13 +386,15 @@ Whenever tasked with creating, editing, or replicating a video, identify your op
 2. Select the matching Archetype and map exact transformation deltas.
 
 #### If Pathway B (Creating From Scratch):
-1. **Interrogate the Product**: Determine the core friction point, the technological breakthrough, the primary interaction loop, and the ultimate value metric.
+1. **Interrogate the Product & 5-Beat Story Spine**: Determine the core friction point, technological breakthrough, opening visual motif, and ultimate payoff (`references/creative-editing-grammar.md`).
+2. **Lock Archetype**: Explicitly declare **"Selected Archetype: [Name]"** from the **8 World-Class Archetypes**.
 
 #### If Pathway C (Long-Form 8+ Min Hybrid Essay Edit / Build):
 1. **CFR Clock Lock & Language-Aware Sync (`3–7s` Pulse)**: Probe and normalize A-roll to locked integer **`24 fps` CFR** (`-r 24 -vsync cfr`) before any timing work (eliminates VFR and `23.976` vs `24` cumulative drift). For **English** videos, run `--language en` + Silero VAD alignment; for **non-English** videos, **DO NOT generate transcription** or `A_ROLL_CAPTION` overlays—time `CUTAWAY_GRAPHIC` beats purely via acoustic speech-onset/pause detection (`silencedetect` / VAD / RMS envelope, `-80ms` anticipation) and user cue notes in `timeline_map.json`.
 2. **Studio Anchor Palette Extraction**: Extract the single warm Signal Accent directly from the host's physical A-roll anchor prop (e.g., burnt-orange `#EC5C00`), locking Cleanroom Paper (`#F8F8F8`) and Matte Obsidian (`#141414`) around it.
-3. **Chunked Render & Master-Clock Overlay Assembly**: Render each `60–90s` chapter/cutaway independently at exact `24 fps` (`--low-memory-mode` / `--frames-cache-dir`), keep the normalized A-roll + mixed audio (`-19 LUFS` voice + `-32 dBFS` warm ambient bed) as one continuous clock, and composite cutaways via `ffmpeg` `setpts` + `overlay` (**never** I-frame `concat -c copy`), then audit early/mid/late (`10m+`) A/V sync within `±120ms` (`references/long-form-essay-architecture.md`).
-2. **Lock Archetype**: Explicitly declare **"Selected Archetype: [Name]"** from the 6 World-Class Archetypes.
+3. **Chunked Render & Master-Clock Overlay Assembly**: Render each `60–90s` chapter/cutaway independently at exact `24 fps` (`--low-memory-mode` / `--frames-cache-dir`), keep the normalized A-roll + mixed audio (`-19 LUFS` voice + `-32 dBFS` warm ambient bed with J/L cuts and smooth `120ms/450ms` ducking) as one continuous clock, and composite cutaways via `ffmpeg` `setpts` + `overlay` (**never** I-frame `concat -c copy`), then audit early/mid/late (`10m+`) A/V sync within `±120ms` (`references/long-form-essay-architecture.md`).
+
+*(If authoring Pathway B, proceed directly to the 4-Act Storyboard below; apply J/L cuts & carried motion joins across every transition:)*
 3. **Author the 4-Act SaaS Storyboard Arc** (Every beat MUST document all 4 layers):
    - **Act 1: The Monumental Problem Hook (`0.0s – 3.5s`)**:
      * *Layer 1*: Procedural Atmospheric Backdrop (e.g. Electric Cobalt Canvas with dashed orbital curves).
@@ -412,12 +438,13 @@ Whenever tasked with creating, editing, or replicating a video, identify your op
 ### Stage 4: Verification, Auteur Audit & Production Render
 1. Run `npx hyperframes lint` -> Require **0 errors**.
 2. Run `npx hyperframes check` -> Verify **0 runtime errors**, **0 layout collisions**, and **WCAG AA contrast compliance**.
-3. **The From-Scratch Auteur Audit Checklist**:
+3. **The Editorial & Auteur Audit Checklist**:
    - [ ] *Did any scene use a flat background without procedural backdrops, wireframe meridians, or shaders?* ➔ **REJECT & Inject `saas-procedural-backdrops`.**
    - [ ] *Did any headline fade in as a static block without kinetic syllable or word staging?* ➔ **REJECT & Inject `saas-kinetic-typography`.**
-   - [ ] *Did the video employ at least two kinetic typography styles from `saas-kinetic-typography`?* ➔ **MANDATORY.**
+   - [ ] *Did every spoken transition use J/L-cut audio lapping or carried motion joins instead of abrupt dead cuts?* ➔ **MANDATORY (`references/creative-editing-grammar.md`).**
+   - [ ] *Are all typefaces strictly locked to ZetaShot's built-in font roster (`Sora`, `SF Pro Display`, `Helvetica`, `Poppins`, plus `Geist`/`JetBrains Mono` for dev UI/CLI)?* ➔ **MANDATORY.**
    - [ ] *Did interactive clicks have tactile scale depression (`scale: 0.94`) and state morphs?* ➔ **MANDATORY.**
-   - [ ] *Did the audio use dry, judged recordings from `sfx.mjs` with zero bells/chimes and music-only ending (`-16 LUFS / -1.5 dBTP`)?* ➔ **MANDATORY.**
+   - [ ] *Did the audio use dry, judged recordings from `sfx.mjs` with zero bells/chimes and music-only ending (`-16 LUFS / -1.5 dBTP`, `-18.5 LUFS` for long-form essays)?* ➔ **MANDATORY.**
 4. Run dense in-between snapshots across active transition moments (`--at`, `--range`) to verify in-between motion.
-5. Run `npx hyperframes render --quality looks -o output.mp4`.
-6. Inspect the rendered output with `ffprobe` to ensure exact frame duration, audio synchronization, and zero dropped frames.
+5. Run `npx hyperframes render --quality looks -o output.mp4` (or use `blender` MCP + EEVEE when photoreal 3D scenes are required).
+6. Inspect the rendered output with **`cine3 probe`** (container `nclx 1/1/1` `bt709` + locked CFR) and **`cine3 loudnorm`** (LUFS & true peak) alongside `ffprobe` to ensure exact frame duration, A/V synchronization, and zero dropped frames.

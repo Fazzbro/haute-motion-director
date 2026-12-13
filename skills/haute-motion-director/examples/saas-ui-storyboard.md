@@ -8,7 +8,7 @@ Use this template to storyboard high-velocity SaaS animations, web app launches,
 - **Archetype**: `1. SaaS Micro-UI & Product Launch`
 - **Canvas Resolution**: `1920x1080` (or `1280x720`), 30 fps
 - **Canvas / Studio Palette**: Deep Carbon (`#090C15`) / Anodized Black (`#141416`) / Solid White (`#FFFFFF`)
-- **Primary Typography**: `Inter` (Display / Body, tight tracking `-0.035em` to `-0.045em`, line-height `1.02`)
+- **Primary Typography**: `Sora` or `SF Pro Display` (ZetaShot built-in fonts — tight tracking `-0.035em` to `-0.045em`, line-height `1.02`)
 - **Monospace Voice**: `JetBrains Mono` (Keyboard shortcuts, timestamps, coordinate telemetry tags)
 - **Accent Color Token**: Single high-contrast brand accent (e.g., Electric Cobalt `#3241CF` or Indigo `#6366F1`)
 - **Strict Anti-Slop Constraints**: Zero dull grey toggle overlays. Zero capsule stadium eyebrow pills (`border-radius: 999px`). Zero glowing green status dots. Zero red/green strikethrough diff comparison boxes. All UI surfaces are solid crisp white or solid obsidian, and all feature transformations happen organically in-situ inside the native UI window.

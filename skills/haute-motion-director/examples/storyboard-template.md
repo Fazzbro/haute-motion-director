@@ -8,7 +8,7 @@ Use this template to storyboard any original high-end film from scratch.
 - **Project Title**: [e.g., Quantum Coherence in Room-Temperature Superlattices]
 - **Target Duration**: `20.000s` (600 frames @ 30 fps)
 - **Canvas Resolution**: `1280x720` or `1920x1080`
-- **Primary Font**: `Inter` (Display / Body)
+- **Primary Font**: `Sora` or `Helvetica` (ZetaShot built-in Display / Body)
 - **Metadata Font**: `JetBrains Mono` (HUD / Coordinates)
 - **Accent Color Token**: [e.g., Cadmium Red `#E11D48` or Emerald `#059669`]
 - **Core Specimen**: [e.g., YBCO Crystal Lattice / Synthetic Enzymatic Pocket]
@@ -21,7 +21,7 @@ Use this template to storyboard any original high-end film from scratch.
 - **Canvas**: Obsidian `#000000`
 - **Visual Subject**: Circular microscope viewport (`670px` diameter, centered, inner radial shadow). Footage of raw physical/biological specimen in slow motion drift.
 - **HUD Layer**: Top-left monospace tag: `INDEX // 0084.B`. Tiny crosshair at viewport center.
-- **Climax ($t = 2.500\text{s}$)**: Single understated word in pure white Inter (`42px`): `[keyword]!` (e.g. `eureka!`, `crystallized.`, `coherent.`).
+- **Climax ($t = 2.500\text{s}$)**: Single understated word in pure white `Sora` (`42px`): `[keyword]!` (e.g. `eureka!`, `crystallized.`, `coherent.`).
 - **Audio Stem**:
   - `0.0s – 4.5s`: Deep ambient sub-bass drone (`45 Hz`, `-8dB`).
   - `2.5s`: Dampened mechanical shutter click (`-14dB`).
@@ -29,8 +29,8 @@ Use this template to storyboard any original high-end film from scratch.
 ### Beat 2: The Staccato Typography (`4.500s – 5.300s`)
 - **Canvas**: Pure `#000000`
 - **Visual Subject**: High-contrast typographic cut.
-  - `4.500s – 4.750s`: Word 1: `[The]` (Inter `68px`, white, `left: 80px, top: 208px`).
-  - `4.750s – 5.300s`: Word 2: `[The next]` (Inter `68px`, white).
+  - `4.500s – 4.750s`: Word 1: `[The]` (`Helvetica` `68px`, white, `left: 80px, top: 208px`).
+  - `4.750s – 5.300s`: Word 2: `[The next]` (`Helvetica` `68px`, white).
 - **Audio Stem**: Dry wooden acoustic transient or tape stop (`-12dB`).
 
 ### Beat 3: The Specimen Collage & Target Lock (`5.300s – 8.600s`)
@@ -49,7 +49,7 @@ Use this template to storyboard any original high-end film from scratch.
 ### Beat 4: The 3D Dossier Cascade (`8.600s – 15.100s`)
 - **Canvas**: `#000000`
 - **Phase A (`8.6s – 11.2s`)**:
-  - Central philosophical statement: `"[could be closer than we think]"` in Inter `58px`.
+  - Central philosophical statement: `"[could be closer than we think]"` in `Sora` `58px`.
   - 5 corner research index cards subtly visible at perimeter.
 - **Phase B (`11.2s – 13.0s`)**:
   - Perspective stage (`perspective: 1200px`).
@@ -62,7 +62,7 @@ Use this template to storyboard any original high-end film from scratch.
 - **Canvas**: Split black / white.
 - **Visual Subject**:
   - Expanding white pane sweeps across screen from `250px` to `1254px` (98.0% width).
-  - Huge 510px Inter numerals step discretely: `[52% -> 74% -> 85% -> 96% -> 98%]`.
+  - Huge 510px `Poppins` / `Helvetica` numerals step discretely: `[52% -> 74% -> 85% -> 96% -> 98%]`.
   - In the remaining 2% black strip on the right, the core living specimen continues in slow motion.
 - **Audio Stem**: Rapid mechanical ratchet / counter clicks (`-14dB`).
 

@@ -1,9 +1,10 @@
 {
   "name": "haute-motion-director",
   "displayName": "Haute Motion Director",
-  "version": "3.2.0",
-  "description": "Zero-slop motion graphics, SaaS product launch direction, and 8+ minute long-form hybrid video essay editing/architecture (`24fps` A-roll + editorial explainers), bundling Remotion markup/motion blur, kinetic typography, procedural studio backdrops, Reverie (`reverie-gradients.netlify.app`) 60fps animated gradients as default, and Cinetic-powered licensed studio SFX + beat-aligned music across 7 auteur archetypes.",
+  "version": "4.0.0",
+  "description": "Industry-standard zero-slop creative editing & motion direction plugin: 8 auteur visual archetypes (SaaS Micro-UI, Teenage Engineering Hardware, Developer CLI, Swiss Monograph, Deep-Tech Specimen, Living Data, 24fps Long-Form Essays with non-English zero-transcription acoustic sync, and TypeSafe Architectural Blueprint Launch), J/L-cut & carried-join editing grammar, ZetaShot built-in font lock (Sora/SF Pro/Helvetica/Poppins), Reverie 60fps optical shaders, Cinetic licensed SFX + sidechain ducking, Remotion motion blur, imzache-style 4:3/9:16 Reels, and cine3 Windows QC.",
   "suggestedPrompts": [
+    "Edit or create an Instagram Reel in imzache's 4:3 mixed-media storytelling style",
     "Direct and code a zero-slop SaaS product launch video in HyperFrames or Remotion",
     "Edit or create an 8+ minute hybrid talking-head video essay with 24fps editorial motion graphics",
     "Add expanding highlight boxes, handwritten marginalia arrows, or chapter steppers to my scene",

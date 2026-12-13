@@ -50,7 +50,7 @@ Mechanical, tactile, precision-milled physical hardware. Zero digital gradients;
 
 ### Palette & Material Rules
 - **Canvases**: Bead-Blasted Aluminum (`#E2E2E0`), Warm ABS Plastic (`#DCD6CD`), Matte Carbon (`#161616`), Safety Orange (`#FF5722`).
-- **Typography**: Industrial Monospace (`BM mini`, `JetBrains Mono`, `DIN 1451`). All uppercase, tracked `0.15em`.
+- **Typography**: Industrial Monospace (`JetBrains Mono`) and geometric display (`Sora`, `Poppins`). All uppercase, tracked `0.15em`.
 - **Display Screens**: Amber 7-segment LEDs or 5x7 Dot-Matrix displays on recessed dark displays.
 
 ### Key CSS & GSAP Snippets
@@ -89,7 +89,7 @@ Raw developer power, compiler speed, and terminal ergonomics.
 
 ### Palette & Material Rules
 - **Canvases**: Pure Console Black (`#0A0B0C`), CRT Amber (`#1A1100`), or Carbon (`#111214`).
-- **Typography**: `JetBrains Mono` or `Fira Code`.
+- **Typography**: `JetBrains Mono` (strictly ZetaShot built-in telemetry mono).
 - **Frames**: UTF-8 box characters (`┌`, `─`, `┐`, `│`, `└`, `┘`).
 
 ### Key Snippets
@@ -119,7 +119,7 @@ Massive scale, intense contrast, and editorial discipline.
 
 ### Palette & Material Rules
 - **Canvases**: Stark High-Contrast Black/White (`#000000` / `#FFFFFF`), Warm Archival Travertine (`#EDE8DF`), Deep Hunter Green (`#122B1E`).
-- **Typography**: Swiss Grotesk (`Inter`, `Söhne`, `Neue Haas Grotesk`) at colossal scales (`180px – 260px`).
+- **Typography**: Swiss Grotesk (`Helvetica`, `Sora`, `SF Pro Display`) at colossal scales (`180px – 260px`), paired with `Poppins` italic accents.
 - **Layout**: Dynamic architectural columns with 1px hairline divider borders.
 
 ---

@@ -29,7 +29,7 @@ This skill provides ready-to-use, zero-slop architectural recipes for the 5 sign
 **Best For**: Big opening problem statements (`"Every day, your market is telling you something"`).
 
 #### Key Ingredients:
-1. **Ultra-Tight Grotesk Ink**: `Inter` / `Helvetica Neue`, `font-size: 80px–118px`, `font-weight: 400`, `letter-spacing: -0.045em`, `line-height: 1.02`. Solid white ink on cobalt `#3241CF` or obsidian `#000000`.
+1. **Ultra-Tight Grotesk Ink**: `'Sora'`, `'Helvetica'`, or `'SF Pro Display'` (ZetaShot built-in fonts only — never `Inter`), `font-size: 80px–118px`, `font-weight: 400`, `letter-spacing: -0.045em`, `line-height: 1.02`. Solid white ink on cobalt `#3241CF` or obsidian `#000000`.
 2. **Expanding Inverted Highlight Boxes**: Rather than coloring text with a highlighter pen, text wraps inside an expanding solid white box (`background: #FFFFFF; color: #3241CF`) that scales its width from left to right (`width: 0 → fit-content` with `clip-path` or `scaleX` origin left).
 3. **Ghost Word Departures**: As the camera pans right toward the next word, previous words drift to the left and drop in opacity (`opacity: 1 → 0.18`, `x: 0 → -120px`), creating spatial continuity.
 4. **Fisheye Ribbon Echo Punch**: The final climactic word (`"something"`) cuts hard to a 5-row echoing cascade spanning the screen, curved along a cylindrical 3D arc using SVG paths or scale/perspective transforms (`center row: 148px, 1.0 opacity; flanking rows: 112px, 86px with 0.55/0.25 opacity`), capped by cropped framing words (`so` / `g`).
@@ -136,9 +136,9 @@ tl.fromTo(".echo-row-center",
 
 #### Ingredients & Rules:
 1. **A-Roll Single-Word Highlight Caption**:
-   - Minimal 1-line lower-center overlay over A-roll (`font-size: 24px–28px`, `Inter`, `-0.02em`, crisp `0 2px 12px rgba(0,0,0,0.65)` shadow).
+   - Minimal 1-line lower-center overlay over A-roll (`font-size: 24px–28px`, `'SF Pro Display'` or `'Sora'`, `-0.02em`, crisp `0 2px 12px rgba(0,0,0,0.65)` shadow).
    - Words appear on spoken stress cadence; **at most one operative word** receives an expanding solid Signal Accent backing (`background: #EC5C00; color: #FFFFFF; padding: 2px 8px; border-radius: 3px`) driven via `scaleX: 0 → 1`.
 2. **Full-Bleed Color-Flood Weight-Contrast Slot Roll**:
    - Instant hard cut to `100%` Signal Accent (`#EC5C00`) canvas. Crisp white bold prefix (`font-weight: 700`, e.g., `"Your content structure: "`) holds steady while the trailing subject swaps vertically in light weight (`font-weight: 300`, `y: 28px → 0`, `opacity: 0 → 1`).
 3. **Handwritten Ink Marginalia + Bezier Loop Arrow**:
-   - Contrast geometric sans chapter headers (`CHAPTER 1`, `01`) against casual marker handwriting (`Caveat` / brush script, `26px–32px`) revealing word-by-word (`opacity: 0.45 → 1.0`, `80ms/word` stagger) while an organic curved `<path>` arrow draws onto margins via `stroke-dashoffset`.
+   - Contrast geometric sans chapter headers (`CHAPTER 1`, `01` in `'Sora'` / `'Helvetica'`) against editorial italic callouts (`'Poppins'` italic `400/600`, `26px–32px`) revealing word-by-word (`opacity: 0.45 → 1.0`, `80ms/word` stagger) while an organic curved `<path>` arrow draws onto margins via `stroke-dashoffset`.

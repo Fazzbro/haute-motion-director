@@ -4,7 +4,7 @@ Modular Antigravity plugin bundling auteur motion direction, Remotion markup/mot
 
 ## Triple Execution System: Replication, From-Scratch & Long-Form (8+ Min)
 
-Haute Motion Director (`v3.0.0`) supports three production-grade operational pathways:
+Haute Motion Director (`v4.0.0`) enforces industry-standard film continuity (`references/creative-editing-grammar.md`), ZetaShot's built-in font system (`Sora`, `SF Pro Display`, `Helvetica`, `Poppins`, plus `Geist`/`JetBrains Mono` strictly for dev/CAD telemetry), and supports three production-grade operational pathways:
 
 1. **Pathway A: High-Density Motion Forensics & Replication** (When reference footage is provided):
    - Dense frame sampling ($6–10\text{ frames/cut}$) to eliminate static slide blind spots.
@@ -25,7 +25,8 @@ Haute Motion Director (`v3.0.0`) supports three production-grade operational pat
 
 ## Bundled Skills
 
-- **`haute-motion-director`** (`skills/haute-motion-director/SKILL.md`) — Zero-slop art direction, 60+ negative aesthetic constraints, 7 visual archetypes (including `Archetype 7` long-form `24fps` video essays), high-density continuous motion forensics, and HyperFrames multi-scene engineering.
+- **`haute-motion-director`** (`skills/haute-motion-director/SKILL.md`) — Zero-slop art direction, 60+ negative aesthetic constraints, 8 visual archetypes (including `Archetype 7` long-form `24fps` essays and `Archetype 8` TypeSafe blueprint launch films), J/L-cut & carried-join editing grammar, ZetaShot font lock, and `cine3 probe`/`loudnorm` delivery QC.
+- **`imzache-reel-director`** (`skills/imzache-reel-director/SKILL.md`) — 4:3 / 9:16 mixed-media Instagram Reel & Shorts storytelling (20–45 cuts/min, feathered subject layers, slit-bar reveals, radar photo fans, 3D tilted SaaS UIs).
 - **`saas-kinetic-typography`** (`skills/saas-kinetic-typography/SKILL.md`) — 6 signature kinetic typography styles:
   1. Cobalt expanding highlight box & fisheye ribbon echo punch
   2. In-situ nested forum/review thread (Reddit/Slack/Discord) with SVG stems, real-time typing, and optical depth-of-field blur
