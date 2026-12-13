@@ -20,14 +20,14 @@ All sounds MUST come from `../saas-code-sfx/scripts/sfx.mjs`—never synthetic s
 | **3D Magazine Page Turn** | `mixkit-2384` (paper slide) | Mid-turn (`rotateY = -60deg`) | `+6 dB` |
 | **Tilted UI Typing & Click** | `mixkit-1125` (every 2nd–3rd key) + `mixkit-3124` on click | Exact dip frame (`scale: 0.94`) | `-14 dB` (quiet) |
 | **Macro Cut / Switch Hit** | Muted ground impact (`mixkit-2070`) | Scene downbeat | `+7 dB` |
-| **Soft CTA Tail (Last 4–5s)** | **Music only — ZERO SFX** | Clean bed sustain + smooth `1.2s` fade | Bed only |
+| **Closing request** | Leave space for the final word. An optional contact sound can land on the keyword. | After the action, let the music resolve | Keep dialogue clear |
 
 ---
 
 ## 2. Pacing Cadence Checklist
 
-1. **Hook Lock (`0.0s – 1.5s`)**: Whip blur + speaker gesture + first spatial word MUST land before `0.40s`.
-2. **Maximum Static Window**: Never hold any single camera scale or graphic layout static for more than `2.4s` (`imzache` median beat interval is `1.32s – 1.96s`).
+1. **Opening.** Identify the first readable gesture, word or silhouette. Use a fast opening only when it gives the viewer a clear subject.
+2. **Pacing.** Review the movement inside a shot alongside the cut frequency. A held camera can make a changing arrangement easier to follow.
 3. **30% Acoustic Breathing Room**: Even at `20–45 cuts/min`, leave at least `30%` of cuts **SFX-free** (carried solely by vocal cadence and the music groove) to prevent listener fatigue.
 4. **Master Mix Command**:
    ```bash

@@ -1,7 +1,6 @@
 """
 Syllable-Locked Beat & Word Choreography Compiler for imzache-reel-director.
-Converts Whisper word_timestamps JSON into a 24fps/30fps beat-locked
-imzache_storyboard.json enforcing 20-45 cuts/min cadence and per-word emphasis.
+Draft a speech-timed storyboard. Beats can share a scene. Review all visual suggestions.
 """
 import argparse
 import json
@@ -14,17 +13,6 @@ TURN_WORDS = {
     "story", "million", "zero", "never", "tired", "better", "rule", "rules",
     "link", "bio", "comment", "creator", "digital", "products", "clients",
 }
-PRIMITIVE_ROTATION = [
-    "EditorialSubjectLayer",
-    "CleanroomReset",
-    "BentoMemoryWall",
-    "ArollSpatialType",
-    "MacroPropCutaway",
-    "SlitBarReveal",
-    "RadarPhotoFan",
-    "PageTurn3D",
-    "TiltedUIStage",
-]
 
 
 def classify_word(word: str) -> str:
@@ -40,25 +28,25 @@ def suggest_primitive(text: str, beat_idx: int) -> str:
     low = text.lower()
     if beat_idx == 0:
         return "WhipOpener"
-    if beat_idx == 1:
-        return "EditorialSubjectLayer"
-    if any(k in low for k in ("app", "website", "store", "build", "built", "tool", "dashboard", "invoice", "digital product")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("app", "website", "store", "build", "built", "tool", "dashboard", "invoice", "digital product")):
         return "TiltedUIStage"
-    if any(k in low for k in ("family", "friends", "memories", "learned", "test next", "photos")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("family", "friends", "memories", "learned", "test next", "photos")):
         return "RadarPhotoFan"
-    if any(k in low for k in ("hours", "working", "grind", "day", "night", "routine")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("hours", "working", "grind", "day", "night", "routine")):
         return "SlitBarReveal"
-    if any(k in low for k in ("burnout", "missing", "broke", "empty", "flame", "zero", "never")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("burnout", "missing", "broke", "empty", "flame", "zero", "never")):
         return "MacroPropCutaway"
-    if any(k in low for k in ("all in", "point", "rule", "lesson", "switch", "asap")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("all in", "point", "rule", "lesson", "switch", "asap")):
         return "CleanroomReset"
-    if any(k in low for k in ("templates", "clients", "saved", "folder", "videos", "ideas")):
+    if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in ("templates", "clients", "saved", "folder", "videos", "ideas")):
         return "BentoMemoryWall"
-    return PRIMITIVE_ROTATION[beat_idx % len(PRIMITIVE_ROTATION)]
+    return "ArollSpatialType"
 
 
-def compile_storyboard(transcript_path: str, out_path: str, fps: int = 30, max_beat_sec: float = 2.2) -> None:
+def compile_storyboard(transcript_path: str, out_path: str, fps: float = 30, max_beat_sec: float = 2.2) -> None:
     data = json.loads(pathlib.Path(transcript_path).read_text(encoding="utf-8"))
+    if fps <= 0 or max_beat_sec <= 0:
+        raise ValueError("Frame rate and beat length must be positive")
     words = []
     for seg in data.get("segments", []):
         for w in seg.get("words", []):
@@ -98,6 +86,12 @@ def compile_storyboard(transcript_path: str, out_path: str, fps: int = 30, max_b
             beat_end = float(data.get("duration", w["end"])) if i == len(words) - 1 else words[i + 1]["start"]
             phrase = " ".join(x["word"] for x in cur)
             prim = suggest_primitive(phrase, len(beats))
+            previous = beats[-1]["primitive"] if beats else None
+            if prim == "ArollSpatialType" and previous not in (None, "WhipOpener"):
+                prim = previous
+            if prim == "ArollSpatialType" and previous == "WhipOpener":
+                prim = "EditorialSubjectLayer"
+            action = "open" if not beats else "continue" if prim == previous else "handoff"
             beats.append({
                 "index": len(beats),
                 "startSec": round(beat_start, 3),
@@ -105,6 +99,16 @@ def compile_storyboard(transcript_path: str, out_path: str, fps: int = 30, max_b
                 "startFrame": int(round(beat_start * fps)),
                 "endFrame": int(round(beat_end * fps)),
                 "primitive": prim,
+                "motionPlan": {
+                    "action": action,
+                    "anchor": None,
+                    "layers": [],
+                    "lastClearOutgoingFrame": None,
+                    "peakMotionFrame": None,
+                    "firstReadableFrame": None,
+                    "holdThroughFrame": None,
+                    "soundCue": None,
+                },
                 "phrase": phrase,
                 "words": [
                     {
@@ -119,24 +123,27 @@ def compile_storyboard(transcript_path: str, out_path: str, fps: int = 30, max_b
             cur = []
 
     total_sec = float(data.get("duration", words[-1]["end"]))
-    cuts_per_min = round(len(beats) / (total_sec / 60.0), 1)
+    if total_sec <= 0:
+        raise ValueError("Transcript duration must be positive")
+    beats_per_min = round(len(beats) * 60 / total_sec, 1)
     out = {
         "fps": fps,
         "durationSec": round(total_sec, 3),
         "beatCount": len(beats),
-        "cutsPerMin": cuts_per_min,
+        "beatsPerMin": beats_per_min,
+        "cutsPerMin": None,  # A transcript cannot establish picture cuts.
         "beats": beats,
     }
     pathlib.Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     pathlib.Path(out_path).write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Compiled {len(beats)} beats ({cuts_per_min} cuts/min) -> {out_path}")
+    print(f"Compiled {len(beats)} beats ({beats_per_min} beats/min) -> {out_path}")
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description="Compile Whisper word timestamps into imzache beat storyboard.")
     p.add_argument("transcript", help="Path to Whisper transcript.json with word_timestamps")
     p.add_argument("out", help="Output imzache_storyboard.json path")
-    p.add_argument("--fps", type=int, default=30)
+    p.add_argument("--fps", type=float, default=30)
     p.add_argument("--max-beat", type=float, default=2.2)
     args = p.parse_args()
     compile_storyboard(args.transcript, args.out, args.fps, args.max_beat)

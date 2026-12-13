@@ -4,19 +4,14 @@ description: >-
   Forensic Instagram Reel & Mixed-Media Storytelling Director modelled on
   @imzache's auteur editing grammar. Pairs with haute-motion-director for 4:3
   (1440x1080) or 9:16 (1080x1920) hybrid A-roll + photorealistic visual assets,
-  20-45 cuts/min cadence, whip-blur openers, behind-head editorial typography,
+  connected camera moves, whip-blur openers, behind-head editorial typography,
   slit-bar shutter reveals, radar photo fans, 3D page-turns, tilted SaaS UIs,
   Google Flow (via ego-browser) photo/video generation, image-generator
   subagents, and saas-code-sfx sound design.
-version: 2.0.0
-triggers:
-  - imzache style
-  - replicate imzache
-  - instagram reel edit
-  - mixed media reel
-  - visual storytelling reel
-  - collage reel
-  - edit like imzache
+  Use for imzache style, Instagram reel editing, visual storytelling, collage
+  reels and multilingual short-form edits with translated kinetic captions.
+metadata:
+  version: "2.2.0"
 ---
 
 # `imzache` Mixed-Media Reel Director
@@ -26,6 +21,10 @@ triggers:
 This skill extends `haute-motion-director` for **high-retention Instagram Reels, X videos, and Shorts** that blend crisp talking-head A-roll with photorealistic B-roll video/imagery, macro physical metaphors, optical bloom typography, and 3D-tilted UI walkthroughs.
 
 ---
+
+Start with [directing connected shots](./references/connected-shots.md). When references are provided, study the soundtrack and use [the frame inspector](./scripts/inspect_reference.py) to review consecutive frames around transitions. Map what the viewer follows across each change. Plan the outgoing shot and the incoming shot together before choosing effects. Record the anchor, layers, motion, readable hold and sound cue in the storyboard. Keep observations separate from techniques invented for the new edit.
+
+Read [the reference timing and translated edit guide](./references/portrait-and-translated-edits.md) before cutting supplied footage. For multilingual edits, use the reviewed phrase workflow and [caption checker](./scripts/phrase_cues.py). Source timing and delivery preferences take priority over the sample beat lengths and frame sizes below.
 
 ## 0. Hard Aesthetic & Anti-Fake-Asset Laws
 
@@ -38,13 +37,13 @@ Every edit MUST obey `haute-motion-director`'s Taste Constitution PLUS these str
 2. **ZERO Repeated Selfie Grids:**
    - **NEVER** repeat cropped screenshots of the same A-roll speaker inside Bento memory walls or Polaroid photo fans. Every tile in a mosaic or photo fan MUST be a **distinct visual asset** (different environment, object, B-roll clip, or generated editorial photograph).
 3. **4:3 Cinema Framing (or Native 9:16 Source Match):**
-   - `imzache`'s native hybrid format is **`1440×1080` (`4:3`)** @ `24 fps` (documentary stories) or `30 fps` (SaaS/workflow reels). When editing `9:16` talking-head footage without cropping off hands, keep `1080×1920` (`30 fps`) and maintain generous breathing room around the head/cap.
-4. **20–45 Cuts/Min Visual Escalation (`1.3s – 3.0s` Beats):**
-   - Never hold an untouched static A-roll frame for >2.4s. Alternate fluidly between A-roll punch-ins (`1.00x ↔ 1.07x`), optical spatial typography, cleanroom paper resets, macro B&W cutaways, and 3D UI builds.
+   - All four studied reels use 4:3 at 24, 29.97 or 30 fps. Match requested delivery and preserve the source cadence. Test a 4:3 composite for lateral motion when it suits the brief. Check the eyes, hands and dialogue crop before committing. Keep a vertical composition for vertical delivery.
+4. **Pace by meaning and motion:**
+   - Use the observed 20–45 cuts/min as a comparison only. A single camera move can carry several speech beats. Hold on a readable result or a strong performance. Change the scene when the next idea calls for it.
 5. **Clean Feathered Subject Segmentation (No Jagged Yellow Outlines):**
-   - When placing kinetic type behind the speaker, use smooth feathered alpha matting (`blur/defringe`) and natural rim-light blending—never jagged binary masks or thick neon borders. Position behind-head type **above or cleanly flanking the shoulders** so key digits/letters remain 100% legible.
+   - Feather and defringe the matte. Brief, clean accent contours can separate a graphic cutout from a busy collage. Keep natural edges in the studio. Check hair, hands and jacket seams against light and dark backgrounds, including every transition frame.
 6. **Syllable-Locked Kinetic Timing + Real Motion Blur:**
-   - Words appear on exact speech onset (`word_timestamps`), never in static 2-second subtitle blocks. Wrap high-speed whip pans and sliding shutter reveals in `<HtmlInCanvasMotionBlur>` or `<TransitionSeries.Transition motionBlur={{shutterAngle: 180, samples: 12}}>`.
+   - Align matching words to speech onsets. For translations, time short phrases to their corresponding spoken ideas and leave a clean reading hold. Wrap high-speed whip pans and sliding shutter reveals in `<HtmlInCanvasMotionBlur>` or `<TransitionSeries.Transition motionBlur={{shutterAngle: 180, samples: 12}}>`.
 
 ---
 
@@ -58,8 +57,8 @@ Lock **one color temperature** per beat across these 3 verified `imzache` worlds
 | **2. Cleanroom Paper Editorial** | Paper `#F6F4EE` / `#FFFFFF`, Charcoal Ink `#111111`, Hairline Rings `rgba(17,17,17,0.14)`, Amber `#F59E0B` / Crimson `#B91C1C` | Rule resets, radar photo fans, `"What I learned / What I'll test Next"`, Venetian-shadow paper title cards |
 | **3. Archival Monochrome + Single Warm Accent** | Desaturated Film B&W (`saturation: 0`, `contrast: 1.25`, subtle grain), Single Amber/Gold Highlight `#F5B82E` | Origin story flashbacks, slit-bar work montages, macro name-tags, lone fire/ember metaphors |
 
-### Typography Craft (ZetaShot Built-In Fonts Only — Borderless, Optical Glow, Spatial)
-- **Display Grotesk (`'Sora'`, `'SF Pro Display'`, or `'Helvetica'`, `700–900`, `-0.04em` tracking)** paired with **Editorial Italic (`'Poppins'` `italic 400/600` — never `Inter`, `Playfair`, `Instrument Serif`, or `Caveat`)** for single operative words (`story`, `BROKE`, `ZARA`, `And lastly`).
+### Typography in motion
+- Pair a tight, heavy sans with a contrasting script or italic for one key word. Use a compact face for large numerals. Match available licensed fonts by shape and readability. Keep rays behind text, protect the face and reserve depth or reflective highlights for a payoff.
 - **Optical Treatment:** Soft ambient text glow (`text-shadow: 0 0 28px rgba(245, 184, 46, 0.35), 0 8px 24px rgba(0,0,0,0.8)`) or clean borderless solid highlight wipe (`background: #F5B82E; color: #111111; padding: 4px 14px`)—**never** thick black outline strokes or cartoon box shadows.
 
 ---
@@ -82,7 +81,7 @@ Full engineering specs live in [references/motion-primitives.md](./references/mo
 
 ## 3. Visual Asset Generation Pipeline (Google Flow in Ego + `image-generator`)
 
-**Never synthesize crude placeholder drawings.** Read [references/image-asset-pipeline.md](./references/image-asset-pipeline.md) and [references/google-flow-automation.md](./references/google-flow-automation.md) before authoring any scene:
+Inventory supplied clips, verified licensed footage and live product captures first. Use the generation workflow below only for missing assets. **Never synthesize crude placeholder drawings.** Read [references/image-asset-pipeline.md](./references/image-asset-pipeline.md) and [references/google-flow-automation.md](./references/google-flow-automation.md) before authoring any scene:
 
 1. **Build `asset_manifest.json`:** List every distinct B-roll clip, photorealistic prop, texture plate, and multi-plane background needed across all beats.
 2. **Primary Generator — Invoke Google Flow in Ego (`ego-browser`):**
@@ -99,6 +98,8 @@ Full engineering specs live in [references/motion-primitives.md](./references/mo
 
 ## 4. The 4-Act `imzache` Reel Story Grammar
 
+The times illustrate a longer reel. On short cuts, protect the proof and CTA by compressing the setup and mapping each act to the dialogue.
+
 | Act | Timing | Narrative Job | Visual & Motion Execution |
 | :--- | :--- | :--- | :--- |
 | **1. Whip Hook** | `0.0s – 3.5s` | Relatable tension/identity hook (*"So you..."*, *"Every creator..."*, *"I left..."*) | Whip-blur/pixel-melt snap → clean behind-head subject composite OR backlit silhouette → 2.5D Bento wall pull-back |
@@ -111,8 +112,8 @@ Full engineering specs live in [references/motion-primitives.md](./references/mo
 ## 5. Audio & Execution Runbook
 
 Read [references/audio-and-pacing.md](./references/audio-and-pacing.md) and `../saas-code-sfx/SKILL.md`:
-1. **Compile Beat Map (`scripts/build_imzache_beats.py`):** Run Whisper `word_timestamps=True` on A-roll audio, then compile `imzache_storyboard.json` (`20–45 cuts/min` beats + exact per-word `startFrame`/`endFrame` + `hero`/`accent` emphasis).
+1. **Compile the beat map.** Run `python scripts/build_imzache_beats.py transcript.json storyboard.json --fps 24` on word-timed speech, using the output frame rate. Treat the proposals as a draft. Fill the motion plan before rendering. For translated captions follow the phrase workflow above.
 2. **Continuous Warm Floor:** Keep dead silence `< 1.1%`; lay a beat-fitted licensed music bed (`sfx.mjs fit`) underneath voice (`-16.5 LUFS`).
-3. **Dry Unpitched Foley Only:** `paper`, `shutter`, `click.hard`, `key`, `tick`, `kenney-rpg-cloth1` aligned via `leadMs`; zero bells, chimes, sparkles, or trailer risers; music-only ending.
+3. **Sound design.** Align the recorded peak or contact using the cue lead time. Use short tactile sounds, lower the music before a key reveal and leave room for speech. Let the bed resolve after the final action.
 4. **Optical Cinema Render (`ImzachePrimitives.tsx` + `@remotion/motion-blur`):** Wrap compositions inside `<OpticalCinemaPost cutFrames={...}>` for highlight halation, deterministic 35mm grain, and cut-transient chromatic pulses, paired with `<SpatialWordCluster>`, `<OrbitalTextRing>`, `<EditorialSubjectLayer>`, and `<HtmlInCanvasMotionBlur>` / `<TransitionSeries.Transition motionBlur>`.
-5. **Dense Visual QC (`6–10 frames/shot`):** Inspect contact sheets of the rendered output before delivery—reject immediately if any asset looks synthetic/clip-art, if text collides with the speaker's face, or if cutouts show mask halos.
+5. **Check the encoded file.** Review every frame around transitions and sample holds at phone size. Inspect lettering, matte edges, seam frames, audio sync and the final spoken syllable. Run the frame inspector on the export for a direct comparison. Confirm that any workflow shown or claimed reflects the tools actually used.

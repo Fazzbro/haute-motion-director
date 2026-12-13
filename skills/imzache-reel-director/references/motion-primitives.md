@@ -1,6 +1,6 @@
 # Motion Primitives & 3D Camera Choreography (`@imzache` Grammar)
 
-Every primitive below MUST be driven deterministically by `useCurrentFrame()` (Remotion) or a single paused GSAP timeline (HyperFrames). High-speed whip transitions and sliding reveals use `<HtmlInCanvasMotionBlur samples={10} shutterAngle={180}>` or `<TransitionSeries.Transition motionBlur={{shutterAngle: 180, samples: 12}}>`.
+Treat the values below as starting points. Plan the anchor and destination using [connected shots](./connected-shots.md). Drive each move from the timeline, scale timing to the project cadence and isolate blur to the moving layers.
 
 ---
 
